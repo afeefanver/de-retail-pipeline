@@ -1,0 +1,613 @@
+order_id,customer_id,customer_name,customer_email,customer_city,customer_region,order_date,product_category,product_name,quantity,unit_price,order_total
+1222,2,Lance Hoffman,lrobinson@example.com,Port Lindachester,North,2026-03-01,Sports,Jump Rope,3,50.98,152.94
+1290,32,Julia Torres,jeffreykeller@example.com,Joshualand,East,2025/11/21,Home & Kitchen,Cutting Board,3,61.12,183.36
+1348,28,Mandy Green,barnold@example.net,North Charlesberg,North,2025-07-03,Electronics,Phone Charger,2,51.99,103.98
+1005,11,Jesse Mckay,teresa28@example.org,Meaganhaven,West,2026/04/19,Home & Kitchen,Cutting Board,2,138.5,277
+1234,12,Phillip Ryan,georgetracy@example.org,Natashaport,North,2026/04/21,Toys,Puzzle Set,2,17.3,34.6
+1281,37,Carrie Carroll,akelley@example.com,Jasonshire,North,2025/11/03,Electronics,Bluetooth Speaker,3,136.39,409.17
+1238,24,Derek Anderson,stephen10@example.com,North Amandahaven,South,2026/03/24,Toys,Board Game,4,71.11,284.44
+1359,29,Lauren Hernandez,bobbydiaz@example.org,Jasonbury,South,05/18/2026,Home & Kitchen,Cutting Board,4,89.21,356.84
+1536,22,Kevin Shaw,brianromero@example.org,New Carlosbury,Central,16-01-2026,Books,Self-Help Guide,4,170.99,683.96
+1211,34,Jessica Joyce,cruzbarbara@example.com,Lake Ryanhaven,South,2025/04/06,Books,Self-Help Guide,1,75.71,75.71
+1571,32,Julia Torres,jeffreykeller@example.com,Joshualand,East,2025-06-19,Sports,Water Bottle,2,69.52,139.04
+1513,22,Kevin Shaw,brianromero@example.org,New Carlosbury,Central,2025-09-01,Toys,Board Game,3,179.92,539.76
+1420,28,Mandy Green,barnold@example.net,North Charlesberg,North,2025/05/16,Electronics,USB-C Hub,4,22.42,89.68
+1477,6,Nicholas Martin,onelson@example.net,Lake Mark,South,02/27/2025,Books,Cookbook,1,107.66,107.66
+1479,21,Jordan Henderson,smoore@example.org,New Jillton,South,2025-03-02,Apparel,Baseball Cap,2,156,312
+1501,18,Amy Valdez,brownjessica@example.org,East James,Central,03/05/2025,Toys,Building Blocks,1,135.29,135.29
+1127,10,Kendra Maddox DVM,frazierdanny@example.net,Kaylamouth,Central,01/28/2026,Books,Biography,2,173.49,346.98
+1286,14,Joseph Obrien,sarahcampos@example.net,Lake Larry,North,2026/02/25,Toys,Building Blocks,2,106.14,212.28
+1010,6,Nicholas Martin,onelson@example.net,Lake Mark,South,2025-02-18,Apparel,Denim Jacket,4,121.3,485.2
+1358,5,Brian Ramirez,francisco53@example.net,Jacquelineland,South,2025/12/15,Home & Kitchen,Coffee Maker,3,157.79,473.37
+1136,32,Julia Torres,jeffreykeller@example.com,Joshualand,East,2025-02-06,Apparel,Running Shoes,2,150.62,301.24
+1204,33,Martin Ross,sheila14@example.org,Benjaminchester,South,2025-06-04,Sports,Yoga Mat,3,196.57,589.71
+1158,24,Derek Anderson,stephen10@example.com,North Amandahaven,South,03/06/2026,Sports,Yoga Mat,4,125.05,500.2
+1316,3,Tyler Rogers,jamesmichael@example.com,Lindsaymouth,East,10-03-2026,Toys,Building Blocks,5,198.85,994.25
+1443,24,Derek Anderson,stephen10@example.com,North Amandahaven,South,01/28/2026,Apparel,Cotton T-Shirt,5,161.61,808.05
+1012,1,Allison Hill,donaldgarcia@example.net,New Roberttown,North,28-04-2025,Toys,Remote Car,1,62.23,62.23
+1038,37,Carrie Carroll,akelley@example.com,Jasonshire,NORTH,2025-04-13,Books,Cookbook,5,56.71,283.55
+1199,38,Jeremy Lowe,yleon@example.net,Lake Christopher,West,05-04-2026,Toys,Remote Car,2,90.75,181.5
+1235,30,Justin Baxter,sarayoung@example.org,South Angel,West,07-02-2025,Apparel,Cotton T-Shirt,2,177.73,355.46
+1413,37,Carrie Carroll,akelley@example.com,Jasonshire,North,2025/05/14,,Coffee Maker,1,24.42,24.42
+1015,24,Derek Anderson,stephen10@example.com,North Amandahaven,South,2025-06-15,Books,Self-Help Guide,4,8.8,35.2
+1474,4,Jamie Arnold,barbara10@example.net,Port Keith,South,2025/08/13,Home & Kitchen,Non-Stick Pan,2,51.13,102.26
+1106,39,Frances Cardenas,emilywalker@example.org,North Brandon,NORTH,2025/08/20,Sports,Tennis Racket,3,172.73,518.19
+1158,24,Derek Anderson,stephen10@example.com,North Amandahaven,South,03/06/2026,Sports,Yoga Mat,4,125.05,500.2
+1563,26,Elizabeth Alvarado,josephpreston@example.net,West Juan,Central,13-04-2026,Sports,Tennis Racket,4,131.53,526.12
+1242,28,Mandy Green,barnold@example.net,North Charlesberg,North,2025/06/20,Home & Kitchen,LED Lamp,1,146.73,146.73
+1344,5,Brian Ramirez,francisco53@example.net,Jacquelineland,South,2025-02-19,Sports,Resistance Bands,2,18.25,36.5
+1121,1,Allison Hill,donaldgarcia@example.net,New Roberttown,North,2026/04/19,Electronics,USB-C Hub,5,75.55,377.75
+1346,40,Patricia Gibson,jennifercruz@example.com,East Diana,East,2026/05/10,Electronics,Wireless Mouse,5,112.57,562.85
+1062,11,Jesse Mckay,teresa28@example.org,Meaganhaven,West,28-03-2025,Books,Biography,3,23.21,69.63
+1154,24,Derek Anderson,stephen10@example.com,North Amandahaven,South,04/21/2025,Sports,Yoga Mat,5,177.43,887.15
+1115,28,Mandy Green,barnold@example.net,North Charlesberg,North,27-11-2025,Electronics,Wireless Mouse,2,192.57,385.14
+1196,11,Jesse Mckay,teresa28@example.org,Meaganhaven,West,2025-03-20,Books,Biography,2,181.65,363.3
+1347,1,Allison Hill,donaldgarcia@example.net,New Roberttown,North,18-01-2025,Books,Self-Help Guide,1,102.93,102.93
+1494,22,Kevin Shaw,brianromero@example.org,New Carlosbury,Central,07/30/2025,Sports,Jump Rope,5,56.73,283.65
+1372,12,Phillip Ryan,georgetracy@example.org,Natashaport,North,12-02-2026,Home & Kitchen,LED Lamp,5,157.49,787.45
+1462,30,Justin Baxter,sarayoung@example.org,South Angel,West,04/15/2025,Electronics,Wireless Mouse,1,166.92,166.92
+1311,34,Jessica Joyce,cruzbarbara@example.com,Lake Ryanhaven,South,2026-01-06,Books,Mystery Novel,1,166.61,166.61
+1522,31,Timothy Pham,josephcobb@example.org,Brennanfort,East,25-12-2025,Apparel,Running Shoes,1,60.59,60.59
+1333,6,Nicholas Martin,onelson@example.net,Lake Mark,South,2025-07-15,Home & Kitchen,LED Lamp,5,122.57,612.85
+1208,25,Shirley Suarez,justin78@example.net,Cherylhaven,West,18-10-2025,Toys,Plush Toy,2,70.01,140.02
+1534,31,Timothy Pham,josephcobb@example.org,Brennanfort,East,12-05-2025,Toys,Plush Toy,2,189.65,379.3
+1398,29,Lauren Hernandez,bobbydiaz@example.org,Jasonbury,South,05/16/2026,Electronics,Phone Charger,1,160.2,160.2
+1280,40,Patricia Gibson,jennifercruz@example.com,East Diana,East,03-11-2025,Books,Biography,5,100.52,502.6
+1519,13,Keith Miller,wcabrera@example.net,East Donna,North,03/01/2025,Electronics,Webcam,1,184.02,184.02
+1475,21,Jordan Henderson,smoore@example.org,New Jillton,South,2026-01-03,Toys,Remote Car,5,114.9,574.5
+1007,37,Carrie Carroll,akelley@example.com,Jasonshire,North,11/19/2025,Toys,Board Game,4,177.51,710.04
+1006,4,Jamie Arnold,barbara10@example.net,Port Keith,South,2025-08-23,Home & Kitchen,LED Lamp,3,17.91,53.73
+1251,29,Lauren Hernandez,bobbydiaz@example.org,Jasonbury,South,31-03-2025,Toys,Remote Car,1,112.25,112.25
+1361,6,Nicholas Martin,onelson@example.net,Lake Mark,South,10/02/2025,Sports,Resistance Bands,4,66.75,267
+1467,12,Phillip Ryan,georgetracy@example.org,Natashaport,North,12/29/2025,Apparel,Running Shoes,3,91.97,275.91
+1394,37,Carrie Carroll,akelley@example.com,Jasonshire,North,2026/01/28,Apparel,Wool Socks,5,140.22,701.1
+1053,26,Elizabeth Alvarado,josephpreston@example.net,West Juan,Central,2025-12-06,Electronics,Bluetooth Speaker,2,118.21,236.42
+1109,1,Allison Hill,donaldgarcia@example.net,New Roberttown,North,2026/02/23,Toys,Plush Toy,4,61.8,247.2
+1557,1,Allison Hill,donaldgarcia@example.net,New Roberttown,North,2025-04-02,Books,Sci-Fi Anthology,2,190.14,380.28
+1113,37,Carrie Carroll,akelley@example.com,Jasonshire,North,2025/10/23,Electronics,Webcam,3,141.45,424.35
+1026,13,Keith Miller,wcabrera@example.net,East Donna,North,04/05/2026,Sports,Resistance Bands,3,95.21,285.63
+1255,5,Brian Ramirez,francisco53@example.net,Jacquelineland,South,2025/11/13,Toys,Board Game,5,85.11,425.55
+1069,36,Eric Ortiz,,South Elizabeth,North,04/02/2026,Toys,Board Game,4,55.54,222.16
+1230,6,Nicholas Martin,onelson@example.net,Lake Mark,South,2026-01-05,Books,Biography,5,158.35,791.75
+1223,6,Nicholas Martin,onelson@example.net,Lake Mark,South,01/19/2026,Electronics,Bluetooth Speaker,1,168.64,168.64
+1063,16,Crystal Whitehead,chad34@example.net,Lewisberg,South,11/14/2025,Apparel,Denim Jacket,1,14.01,14.01
+1024,7,Rodney Trujillo,nadams@example.net,Port Ronaldburgh,West,18-03-2026,SPORTS,Tennis Racket,4,173.45,693.8
+1149,21,Jordan Henderson,smoore@example.org,New Jillton,South,03/02/2026,Apparel,Denim Jacket,5,175.91,879.55
+1034,16,Crystal Whitehead,chad34@example.net,Lewisberg,South,2026-02-18,Books,Cookbook,5,120.93,604.65
+1526,20,Tammy Allison,richardolson@example.com,East Nicholasfurt,Central,2025/10/09,Sports,Water Bottle,4,54.14,436.13
+1304,7,Rodney Trujillo,nadams@example.net,Port Ronaldburgh,West,07/09/2025,Sports,Water Bottle,2,6.33,12.66
+1330,35,Michelle Harmon,michaeljones@example.net,Cindyville,East,04/30/2026,Apparel,Running Shoes,2,162.13,324.26
+1388,28,Mandy Green,barnold@example.net,North Charlesberg,North,2026-02-03,Toys,Puzzle Set,2,59.28,118.56
+1292,6,Nicholas Martin,onelson@example.net,Lake Mark,South,2025/12/21,Toys,Remote Car,4,46.73,186.92
+1599,28,,barnold@example.net,North Charlesberg,North,13-10-2025,Apparel,Denim Jacket,5,169.97,849.85
+1146,4,Jamie Arnold,barbara10@example.net,Port Keith,South,24-05-2026,Apparel,Baseball Cap,3,47.71,143.13
+1431,17,Laura Sanchez,maguirre@example.org,Lake Ryanchester,Central,2025-08-09,Electronics,Webcam,5,60.87,304.35
+1380,15,Jessica Holmes,wrightcaleb@example.org,New Jeffrey,South,2025/08/15,Home & Kitchen,LED Lamp,4,155.61,622.44
+1171,18,Amy Valdez,brownjessica@example.org,East James,Central,2025/11/29,Books,Biography,3,93.47,280.41
+1384,29,Lauren Hernandez,bobbydiaz@example.org,Jasonbury,South,2025-11-23,Home & Kitchen,Coffee Maker,1,9.4,9.4
+1036,17,Laura Sanchez,maguirre@example.org,Lake Ryanchester,Central,29-07-2025,Apparel,Running Shoes,4,30.52,122.08
+1227,4,Jamie Arnold,barbara10@example.net,Port Keith,South,2025/09/02,Toys,Plush Toy,4,17.25,69
+1596,13,Keith Miller,wcabrera@example.net,East Donna,North,03/30/2026,Toys,Remote Car,5,111.59,557.95
+1097,34,Jessica Joyce,cruzbarbara@example.com,Lake Ryanhaven,South,2025/12/19,Toys,Plush Toy,3,73.6,220.8
+1138,3,Tyler Rogers,jamesmichael@example.com,Lindsaymouth,East,2025-11-29,Home & Kitchen,Throw Blanket,3,88.98,266.94
+1125,8,Judy Baker,julieryan@example.net,Hurstfurt,Central,2026-04-18,Toys,Puzzle Set,4,186.87,747.48
+1529,18,Amy Valdez,brownjessica@example.org,East James,Central,29-11-2025,Home & Kitchen,Throw Blanket,-2,34.24,-68.48
+1454,4,Jamie Arnold,barbara10@example.net,Port Keith,South,03/22/2026,Apparel,Running Shoes,3,170.93,512.79
+1253,8,Judy Baker,julieryan@example.net,Hurstfurt,Central,07/25/2025,Apparel,Wool Socks,1,75.37,75.37
+1270,13,Keith Miller,wcabrera@example.net,East Donna,North,2025/06/13,Books,Sci-Fi Anthology,4,176.42,705.68
+1299,26,Elizabeth Alvarado,josephpreston@example.net,West Juan,Central,05/23/2026,Toys,Remote Car,1,6.81,6.81
+1279,10,Kendra Maddox DVM,frazierdanny@example.net,Kaylamouth,Central,24-05-2025,Books,Self-Help Guide,2,81.63,163.26
+1233,7,Rodney Trujillo,nadams@example.net,Port Ronaldburgh,West,12/07/2025,Electronics,Bluetooth Speaker,5,71.02,355.1
+1354,3,Tyler Rogers,jamesmichael@example.com,Lindsaymouth,East,18-03-2025,Books,Biography,1,39.97,39.97
+1463,15,Jessica Holmes,wrightcaleb@example.org,New Jeffrey,South,05/14/2025,Sports,Water Bottle,1,118.55,118.55
+1040,35,Michelle Harmon,michaeljones@example.net,Cindyville,East,2025-11-06,Toys,Plush Toy,3,186.69,560.07
+1537,31,Timothy Pham,josephcobb@example.org,Brennanfort,East,2025-02-24,Sports,Resistance Bands,5,28.36,141.8
+1033,33,Martin Ross,sheila14@example.org,Benjaminchester,South,03/24/2025,Electronics,Phone Charger,1,136.67,136.67
+1453,6,Nicholas Martin,onelson@example.net,Lake Mark,South,04/08/2025,Toys,Board Game,1,120.42,120.42
+1484,37,Carrie Carroll,akelley@example.com,Jasonshire,North,02/03/2025,Books,Self-Help Guide,5,48.07,240.35
+1151,19,Donald Wright,ramosmichelle@example.net,North Deniseside,North,2025-12-13,Sports,Yoga Mat,2,152.06,304.12
+1170,29,Lauren Hernandez,bobbydiaz@example.org,Jasonbury,South,2025-03-17,Home & Kitchen,Cutting Board,2,17.81,35.62
+1341,25,Shirley Suarez,justin78@example.net,Cherylhaven,West,2025/09/09,Books,Self-Help Guide,3,153.86,461.58
+1423,11,Jesse Mckay,teresa28@example.org,Meaganhaven,West,27-03-2026,Toys,Puzzle Set,2,184.38,368.76
+1503,27,Michael Farrell,dking@example.org,Calderonton,East,05/02/2026,Sports,Water Bottle,1,81.99,81.99
+1440,37,Carrie Carroll,akelley@example.com,Jasonshire,North,2025/03/20,Sports,Jump Rope,3,15.81,47.43
+1166,16,Crystal Whitehead,chad34@example.net,Lewisberg,South,2025-11-28,Apparel,Running Shoes,1,29.72,29.72
+1275,13,Keith Miller,wcabrera@example.net,East Donna,North,07-01-2026,Electronics,Webcam,5,92.82,464.1
+1511,17,Laura Sanchez,maguirre@example.org,Lake Ryanchester,Central,2026/01/28,Books,Biography,4,12.31,49.24
+1340,2,Lance Hoffman,lrobinson@example.com,Port Lindachester,North,2025/09/25,Home & Kitchen,Non-Stick Pan,2,69.32,138.64
+1181,36,Eric Ortiz,jterry@example.org,South Elizabeth,North,27-01-2025,Electronics,USB-C Hub,3,142.03,426.09
+1436,40,Patricia Gibson,jennifercruz@example.com,East Diana,East,26-02-2025,Toys,Puzzle Set,1,7.47,7.47
+1048,36,Eric Ortiz,jterry@example.org,South Elizabeth,North,02/21/2026,Apparel,Denim Jacket,2,176.88,353.76
+1318,27,Michael Farrell,dking@example.org,Calderonton,East,2026/01/19,Sports,Tennis Racket,4,20.65,82.6
+1586,22,Kevin Shaw,brianromero@example.org,New Carlosbury,Central,2025/10/29,Apparel,Denim Jacket,4,122.49,489.96
+1447,20,Tammy Allison,richardolson@example.com,East Nicholasfurt,Central,2025-12-02,Books,Sci-Fi Anthology,1,76.94,76.94
+1174,26,Elizabeth Alvarado,josephpreston@example.net,West Juan,Central,2026-03-02,Home & Kitchen,LED Lamp,3,134.7,404.1
+1541,14,Joseph Obrien,sarahcampos@example.net,Lake Larry,North,06/22/2025,Sports,Yoga Mat,2,124.82,249.64
+1327,34,Jessica Joyce,cruzbarbara@example.com,Lake Ryanhaven,South,2025/08/15,Home & Kitchen,Throw Blanket,1,113.56,113.56
+1284,40,Patricia Gibson,jennifercruz@example.com,East Diana,East,01/25/2026,Toys,Puzzle Set,1,116.65,116.65
+1397,25,Shirley Suarez,justin78@example.net,Cherylhaven,West,2026/05/22,Toys,Board Game,4,143.48,573.92
+1364,33,Martin Ross,sheila14@example.org,Benjaminchester,South,2026-02-22,Electronics,Wireless Mouse,3,113.07,339.21
+1029,4,Jamie Arnold,barbara10@example.net,Port Keith,South,2025/06/18,Electronics,Webcam,3,185.67,557.01
+1543,13,Keith Miller,wcabrera@example.net,East Donna,North,2026-01-18,Home & Kitchen,Cutting Board,2,8.49,16.98
+1355,21,Jordan Henderson,smoore@example.org,New Jillton,South,01/17/2025,Books,Cookbook,4,186.13,744.52
+1410,18,Amy Valdez,brownjessica@example.org,East James,Central,2026/01/13,Sports,Water Bottle,5,5.48,27.4
+1502,35,Michelle Harmon,michaeljones@example.net,Cindyville,East,02/28/2026,Books,Mystery Novel,4,164.59,658.36
+1027,5,Brian Ramirez,francisco53@example.net,Jacquelineland,South,2026-03-30,Electronics,Phone Charger,1,193.95,193.95
+1260,17,Laura Sanchez,maguirre@example.org,Lake Ryanchester,Central,21-07-2025,Apparel,Running Shoes,5,109.03,545.15
+1104,5,Brian Ramirez,francisco53@example.net,Jacquelineland,South,2026/02/15,Electronics,Phone Charger,1,34.59,34.59
+1268,29,Lauren Hernandez,bobbydiaz@example.org,Jasonbury,South,09/11/2025,Electronics,Wireless Mouse,3,189.35,568.05
+1414,30,Justin Baxter,sarayoung@example.org,South Angel,West,2025-01-17,Apparel,Wool Socks,4,5.13,20.52
+1349,40,Patricia Gibson,jennifercruz@example.com,East Diana,East,16-09-2025,Home & Kitchen,LED Lamp,1,77.75,77.75
+1194,40,Patricia Gibson,jennifercruz@example.com,East Diana,East,17-04-2026,Electronics,Webcam,1,52.45,52.45
+1116,37,Carrie Carroll,akelley@example.com,Jasonshire,North,22-01-2025,Books,Mystery Novel,2,96.75,193.5
+1173,14,Joseph Obrien,sarahcampos@example.net,Lake Larry,North,2026/03/17,Apparel,Wool Socks,3,166.35,499.05
+1057,22,Kevin Shaw,brianromero@example.org,New Carlosbury,Central,2025-11-18,Toys,Remote Car,5,65.31,326.55
+1159,18,Amy Valdez,brownjessica@example.org,East James,Central,03-02-2025,Apparel,Wool Socks,4,190.36,761.44
+1239,12,Phillip Ryan,georgetracy@example.org,Natashaport,North,2026/05/24,Home & Kitchen,Cutting Board,3,161.22,483.66
+1419,15,Jessica Holmes,wrightcaleb@example.org,New Jeffrey,South,2026-04-01,Electronics,Bluetooth Speaker,1,197.69,197.69
+1540,32,Julia Torres,jeffreykeller@example.com,Joshualand,East,12/07/2025,Home & Kitchen,Coffee Maker,1,93.15,93.15
+1072,10,Kendra Maddox DVM,frazierdanny@example.net,Kaylamouth,Central,2025/08/25,Toys,Puzzle Set,2,17.52,35.04
+1523,25,Shirley Suarez,justin78@example.net,Cherylhaven,West,02/20/2025,Books,Cookbook,2,131.24,262.48
+1206,40,Patricia Gibson,jennifercruz@example.com,East Diana,East,12-06-2025,Home & Kitchen,Throw Blanket,4,84.71,338.84
+1017,6,Nicholas Martin,onelson@example.net,Lake Mark,South,2026-05-13,Books,Cookbook,2,133.65,267.3
+1515,7,Rodney Trujillo,nadams@example.net,Port Ronaldburgh,West,08/22/2025,Home & Kitchen,LED Lamp,3,57.54,172.62
+1426,6,Nicholas Martin,onelson@example.net,Lake Mark,South,12-09-2025,Toys,Building Blocks,3,45.06,135.18
+1177,36,Eric Ortiz,jterry@example.org,South Elizabeth,North,2025-12-04,Sports,Water Bottle,4,174.28,697.12
+1150,24,Derek Anderson,stephen10@example.com,North Amandahaven,South,29-05-2026,Apparel,Running Shoes,4,193.64,774.56
+1470,13,Keith Miller,wcabrera@example.net,East Donna,North,2025-09-13,SPORTS,Water Bottle,4,111.18,444.72
+1236,21,Jordan Henderson,smoore@example.org,New Jillton,South,2025/11/14,Books,Sci-Fi Anthology,3,12.14,36.42
+1385,22,Kevin Shaw,brianromero@example.org,New Carlosbury,Central,04/22/2025,Toys,Puzzle Set,5,39.02,195.1
+1190,19,Donald Wright,ramosmichelle@example.net,North Deniseside,North,2025-12-02,Electronics,Webcam,4,39.26,157.04
+1070,16,Crystal Whitehead,chad34@example.net,Lewisberg,South,2025/10/11,Toys,Puzzle Set,3,90.78,272.34
+1533,31,Timothy Pham,,Brennanfort,East,03-01-2026,Apparel,Baseball Cap,2,62.29,124.58
+1040,35,Michelle Harmon,michaeljones@example.net,Cindyville,East,2025-11-06,Toys,Plush Toy,3,186.69,560.07
+1369,32,Julia Torres,jeffreykeller@example.com,Joshualand,East,2025/07/20,Electronics,USB-C Hub,3,6.32,18.96
+1061,21,Jordan Henderson,smoore@example.org,New Jillton,South,2026/04/22,Sports,Resistance Bands,5,97.27,486.35
+1351,6,Nicholas Martin,onelson@example.net,Lake Mark,South,2025-02-02,Sports,Tennis Racket,4,112.78,451.12
+1254,37,Carrie Carroll,akelley@example.com,Jasonshire,North,2026/01/13,Books,Cookbook,5,177.43,887.15
+1442,8,Judy Baker,julieryan@example.net,Hurstfurt,Central,2025-08-22,Electronics,Wireless Mouse,2,13.97,27.94
+1294,16,Crystal Whitehead,chad34@example.net,Lewisberg,South,2025-09-06,Toys,Plush Toy,2,129.4,258.8
+1059,27,Michael Farrell,dking@example.org,Calderonton,East,01/24/2026,Books,Biography,3,84.18,252.54
+1213,10,Kendra Maddox DVM,frazierdanny@example.net,Kaylamouth,Central,21-03-2025,Electronics,Phone Charger,5,167.85,839.25
+1427,39,Frances Cardenas,emilywalker@example.org,North Brandon,North,2025/07/13,Home & Kitchen,Coffee Maker,2,101.5,203
+1556,36,Eric Ortiz,jterry@example.org,,North,05/24/2026,Toys,Board Game,3,50.73,152.19
+1315,20,Tammy Allison,richardolson@example.com,East Nicholasfurt,Central,2025/01/23,Home & Kitchen,Coffee Maker,2,117.77,235.54
+1401,24,Derek Anderson,stephen10@example.com,North Amandahaven,South,2025/02/12,Books,Cookbook,4,24.97,99.88
+1477,6,Nicholas Martin,onelson@example.net,Lake Mark,South,02/27/2025,Books,Cookbook,1,107.66,107.66
+1576,36,Eric Ortiz,jterry@example.org,South Elizabeth,North,2025/07/31,Home & Kitchen,Throw Blanket,1,164.23,164.23
+1231,33,Martin Ross,sheila14@example.org,Benjaminchester,South,2025/01/21,Sports,Yoga Mat,4,196.3,785.2
+1051,30,Justin Baxter,sarayoung@example.org,South Angel,West,25-12-2025,Apparel,Denim Jacket,1,133.71,133.71
+1274,24,Derek Anderson,stephen10@example.com,North Amandahaven,South,17-02-2026,Electronics,Webcam,1,116.2,116.2
+1335,1,Allison Hill,donaldgarcia@example.net,New Roberttown,North,08/05/2025,Toys,Building Blocks,4,183.32,733.28
+1585,33,Martin Ross,sheila14@example.org,Benjaminchester,South,2026/01/29,Books,Cookbook,3,82.58,247.74
+1163,36,Eric Ortiz,jterry@example.org,South Elizabeth,North,08/01/2025,Apparel,Running Shoes,2,,317.58
+1044,9,Brenda Snyder PhD,hernandezernest@example.net,Carlsonfurt,North,09/26/2025,Toys,Board Game,5,142.61,1453.18
+1014,33,Martin Ross,sheila14@example.org,Benjaminchester,South,19-04-2025,Toys,Plush Toy,5,43.79,218.95
+1152,15,Jessica Holmes,wrightcaleb@example.org,New Jeffrey,South,11-02-2026,Electronics,Webcam,1,56.57,56.57
+1182,20,Tammy Allison,richardolson@example.com,East Nicholasfurt,Central,14-12-2025,Electronics,USB-C Hub,2,115.43,230.86
+1432,33,Martin Ross,sheila14@example.org,Benjaminchester,South,2026/03/02,Toys,Board Game,1,129.9,129.9
+1259,11,Jesse Mckay,teresa28@example.org,Meaganhaven,West,11/27/2025,Home & Kitchen,Cutting Board,3,169.96,509.88
+1167,27,Michael Farrell,dking@example.org,Calderonton,East,2025-04-27,Sports,Tennis Racket,3,105.08,315.24
+1295,4,Jamie Arnold,barbara10@example.net,Port Keith,South,2025/04/13,Home & Kitchen,LED Lamp,1,137.83,137.83
+1509,27,Michael Farrell,dking@example.org,Calderonton,East,2025/04/26,Apparel,Denim Jacket,5,119.65,598.25
+1098,30,Justin Baxter,sarayoung@example.org,South Angel,West,05-10-2025,Home & Kitchen,Non-Stick Pan,1,145.65,145.65
+1469,36,Eric Ortiz,jterry@example.org,South Elizabeth,North,2026-05-06,Electronics,Bluetooth Speaker,4,31.76,127.04
+1486,21,Jordan Henderson,smoore@example.org,New Jillton,South,2025-06-21,Toys,Remote Car,4,7.22,28.88
+1155,36,Eric Ortiz,jterry@example.org,South Elizabeth,North,12/02/2025,Toys,Building Blocks,4,182.33,729.32
+1357,9,Brenda Snyder PhD,,Carlsonfurt,North,22-03-2025,Electronics,Wireless Mouse,4,50.27,201.08
+1460,23,Laura Riley,harveyrobert@example.net,Sarahborough,West,2026-02-10,Toys,Remote Car,3,164.92,494.76
+1056,28,Mandy Green,barnold@example.net,North Charlesberg,North,01/02/2025,Home & Kitchen,LED Lamp,1,190.03,190.03
+1317,5,Brian Ramirez,francisco53@example.net,Jacquelineland,South,2026-04-29,Home & Kitchen,LED Lamp,2,154.95,309.9
+1016,24,Derek Anderson,stephen10@example.com,North Amandahaven,South,11/11/2025,Electronics,USB-C Hub,5,189.66,948.3
+1356,20,Tammy Allison,richardolson@example.com,East Nicholasfurt,Central,06/16/2025,Books,Sci-Fi Anthology,5,69.69,348.45
+1521,8,Judy Baker,julieryan@example.net,Hurstfurt,Central,02/01/2025,Home & Kitchen,LED Lamp,5,91.99,459.95
+1153,8,Judy Baker,julieryan@example.net,Hurstfurt,Central,11-04-2026,Toys,Remote Car,5,79.3,396.5
+1120,6,Nicholas Martin,onelson@example.net,Lake Mark,South,19-11-2025,Home & Kitchen,Coffee Maker,4,173.66,694.64
+1037,20,Tammy Allison,richardolson@example.com,East Nicholasfurt,Central,14-04-2026,Electronics,Wireless Mouse,4,126.13,504.52
+1563,26,Elizabeth Alvarado,josephpreston@example.net,West Juan,Central,13-04-2026,Sports,Tennis Racket,4,131.53,526.12
+1285,8,Judy Baker,julieryan@example.net,Hurstfurt,Central,2025-07-15,Sports,Water Bottle,4,34.53,138.12
+1001,25,Shirley Suarez,justin78@example.net,Cherylhaven,West,22-03-2025,Toys,Plush Toy,3,117.58,352.74
+1162,4,Jamie Arnold,barbara10@example.net,Port Keith,South,12/08/2025,Apparel,Baseball Cap,2,18.38,36.76
+1099,21,Jordan Henderson,smoore@example.org,New Jillton,South,05/03/2025,Apparel,Denim Jacket,4,58.92,235.68
+1224,22,Kevin Shaw,brianromero@example.org,New Carlosbury,Central,05/30/2025,Electronics,Bluetooth Speaker,4,140.73,562.92
+1013,11,Jesse Mckay,teresa28@example.org,Meaganhaven,West,2026-04-10,Toys,Remote Car,5,153.58,767.9
+1482,12,Phillip Ryan,georgetracy@example.org,Natashaport,North,01/01/2026,Toys,Plush Toy,2,78.78,157.56
+1598,5,Brian Ramirez,francisco53@example.net,Jacquelineland,South,07/11/2025,Toys,Plush Toy,1,78.55,78.55
+1178,4,Jamie Arnold,barbara10@example.net,Port Keith,South,22-10-2025,Home & Kitchen,Coffee Maker,5,103.95,519.75
+1157,32,Julia Torres,jeffreykeller@example.com,Joshualand,East,2025-04-29,APPAREL,Baseball Cap,2,80.79,161.58
+1425,38,Jeremy Lowe,yleon@example.net,,West,29-01-2026,Sports,Water Bottle,2,53.32,106.64
+1205,6,Nicholas Martin,onelson@example.net,Lake Mark,South,2025-06-26,Apparel,Wool Socks,4,107.19,428.76
+1086,16,Crystal Whitehead,chad34@example.net,Lewisberg,South,15-04-2025,Toys,Plush Toy,1,160.26,160.26
+1516,27,Michael Farrell,dking@example.org,Calderonton,East,04/02/2025,Sports,Resistance Bands,4,149.48,597.92
+1581,13,Keith Miller,wcabrera@example.net,East Donna,North,2025-12-13,Sports,Yoga Mat,5,29.03,145.15
+1531,32,Julia Torres,jeffreykeller@example.com,Joshualand,East,30-10-2025,Sports,Tennis Racket,4,148.66,594.64
+1506,28,Mandy Green,barnold@example.net,North Charlesberg,North,07/26/2025,Books,Self-Help Guide,3,182.61,547.83
+1025,4,Jamie Arnold,barbara10@example.net,Port Keith,South,2025-04-11,Sports,Water Bottle,-1,53.49,-53.49
+1041,7,Rodney Trujillo,nadams@example.net,Jasonfort,North,18-05-2025,Electronics,Wireless Mouse,5,35.31,176.55
+1518,33,Martin Ross,sheila14@example.org,Benjaminchester,South,02/18/2026,Books,Biography,1,38.88,38.88
+1250,19,Donald Wright,ramosmichelle@example.net,North Deniseside,North,05/18/2026,Electronics,USB-C Hub,1,93.15,93.15
+1408,21,Jordan Henderson,smoore@example.org,New Jillton,South,2025/09/11,Sports,Resistance Bands,5,128.32,641.6
+1377,39,Frances Cardenas,emilywalker@example.org,North Brandon,North,2026/05/06,Books,Biography,4,111.01,444.04
+1191,25,Shirley Suarez,justin78@example.net,Cherylhaven,West,24-08-2025,Electronics,Webcam,1,90.06,90.06
+1030,30,Justin Baxter,sarayoung@example.org,South Angel,West,2025/10/20,Toys,Plush Toy,4,35.19,140.76
+1168,7,Rodney Trujillo,nadams@example.net,Port Ronaldburgh,West,04/08/2026,Books,Mystery Novel,5,63.82,319.1
+1221,33,Martin Ross,sheila14@example.org,Benjaminchester,South,2025/05/31,Electronics,USB-C Hub,4,177.5,710
+1328,38,Jeremy Lowe,yleon@example.net,Lake Christopher,West,2025/06/29,Books,Sci-Fi Anthology,1,194.6,422.35
+1321,35,Michelle Harmon,michaeljones@example.net,Cindyville,East,2026/03/11,Apparel,Denim Jacket,4,72.5,290
+1570,36,Eric Ortiz,jterry@example.org,South Elizabeth,North,2025-02-25,Toys,Puzzle Set,5,170.52,852.6
+1101,20,Tammy Allison,richardolson@example.com,East Nicholasfurt,Central,01/15/2025,Home & Kitchen,Coffee Maker,1,112.9,112.9
+1439,2,Lance Hoffman,lrobinson@example.com,Port Lindachester,North,2025/12/10,Home & Kitchen,Cutting Board,1,56.28,56.28
+1437,9,Brenda Snyder PhD,hernandezernest@example.net,Carlsonfurt,North,01/12/2025,Sports,Water Bottle,5,105.86,529.3
+1330,35,Michelle Harmon,michaeljones@example.net,Cindyville,East,04/30/2026,Apparel,Running Shoes,2,162.13,324.26
+1592,17,Laura Sanchez,maguirre@example.org,Lake Ryanchester,Central,2025-05-30,Toys,Remote Car,2,151.95,303.9
+1586,22,Kevin Shaw,brianromero@example.org,New Carlosbury,Central,2025/10/29,Apparel,Denim Jacket,4,122.49,489.96
+1064,31,,josephcobb@example.org,Brennanfort,East,2025/03/16,Sports,Jump Rope,2,145.08,290.16
+1248,8,Judy Baker,julieryan@example.net,Hurstfurt,Central,01/27/2025,Sports,Jump Rope,4,183.14,732.56
+1582,29,Lauren Hernandez,bobbydiaz@example.org,Jasonbury,South,04/14/2026,Sports,Yoga Mat,5,148.56,742.8
+1391,8,Judy Baker,julieryan@example.net,Hurstfurt,Central,23-12-2025,Sports,Jump Rope,2,163.68,327.36
+1094,34,Jessica Joyce,cruzbarbara@example.com,Lake Ryanhaven,South,2025-07-15,Apparel,Wool Socks,4,,453.04
+1045,36,Eric Ortiz,jterry@example.org,South Elizabeth,North,2025-01-10,Electronics,USB-C Hub,5,12.03,60.15
+1123,19,Donald Wright,ramosmichelle@example.net,North Deniseside,North,2026/03/25,Electronics,Wireless Mouse,5,160.87,804.35
+1142,35,Michelle Harmon,michaeljones@example.net,Cindyville,East,2025-06-11,Sports,Water Bottle,5,63.34,316.7
+1527,30,Justin Baxter,sarayoung@example.org,South Angel,West,2025/11/06,Books,Mystery Novel,1,104.75,104.75
+1399,15,Jessica Holmes,wrightcaleb@example.org,New Jeffrey,South,2025-10-27,Home & Kitchen,Non-Stick Pan,5,61.29,306.45
+1539,22,Kevin Shaw,brianromero@example.org,New Carlosbury,Central,2026/02/24,Apparel,Running Shoes,2,156.89,313.78
+1430,35,Michelle Harmon,michaeljones@example.net,Cindyville,East,2025/06/26,Electronics,Wireless Mouse,5,18.17,90.85
+1392,20,Tammy Allison,richardolson@example.com,East Nicholasfurt,Central,03/28/2025,Home & Kitchen,Coffee Maker,2,64.55,129.1
+1478,1,Allison Hill,donaldgarcia@example.net,New Roberttown,North,12/06/2025,Apparel,Running Shoes,2,184.16,368.32
+1141,17,Laura Sanchez,maguirre@example.org,Lake Ryanchester,Central,16-04-2026,Toys,Building Blocks,4,180.74,722.96
+1415,28,Mandy Green,barnold@example.net,North Charlesberg,North,07/27/2025,Toys,Remote Car,2,175.51,351.02
+1575,3,Tyler Rogers,jamesmichael@example.com,Lindsaymouth,East,2025-01-01,Books,Biography,3,178.57,535.71
+1500,29,Lauren Hernandez,bobbydiaz@example.org,Jasonbury,South,15-02-2025,Sports,Tennis Racket,3,49.12,147.36
+1129,20,Tammy Allison,richardolson@example.com,East Nicholasfurt,Central,05/17/2026,Sports,Jump Rope,4,72.3,289.2
+1218,19,Donald Wright,ramosmichelle@example.net,North Deniseside,NORTH,2026/01/27,,Denim Jacket,5,31.99,159.95
+1079,14,Joseph Obrien,sarahcampos@example.net,Lake Larry,North,11-04-2026,Home & Kitchen,LED Lamp,3,151.64,454.92
+1054,17,Laura Sanchez,maguirre@example.org,Lake Ryanchester,Central,2025-02-09,Books,Sci-Fi Anthology,3,147.07,441.21
+1386,11,Jesse Mckay,teresa28@example.org,Meaganhaven,West,2025/12/05,Sports,Resistance Bands,4,127.8,511.2
+1277,22,Kevin Shaw,brianromero@example.org,New Carlosbury,Central,01/10/2026,Apparel,Baseball Cap,5,83.27,416.35
+1161,13,Keith Miller,wcabrera@example.net,East Donna,North,2025/05/06,Electronics,USB-C Hub,5,194.36,971.8
+1441,37,Carrie Carroll,akelley@example.com,Jasonshire,North,20-06-2025,Apparel,Running Shoes,1,179.38,179.38
+1409,27,Michael Farrell,dking@example.org,Calderonton,East,2026/01/20,Electronics,Wireless Mouse,4,105.54,422.16
+1273,31,Timothy Pham,josephcobb@example.org,Brennanfort,East,2025-10-20,Electronics,Webcam,2,177.08,354.16
+1428,8,Judy Baker,julieryan@example.net,Hurstfurt,Central,2025/09/04,Toys,Plush Toy,1,108.02,108.02
+1362,7,Rodney Trujillo,nadams@example.net,Jasonfort,North,2025-04-04,Home & Kitchen,LED Lamp,3,153.46,460.38
+1574,29,Lauren Hernandez,bobbydiaz@example.org,Jasonbury,South,2025-11-20,Sports,Yoga Mat,1,83.67,83.67
+1595,25,Shirley Suarez,justin78@example.net,Cherylhaven,West,03-03-2026,Books,Mystery Novel,1,150.02,150.02
+1002,5,Brian Ramirez,francisco53@example.net,Jacquelineland,South,02/16/2025,Home & Kitchen,Coffee Maker,2,173.96,347.92
+1096,26,Elizabeth Alvarado,josephpreston@example.net,West Juan,Central,07-09-2025,Toys,Plush Toy,3,97.29,291.87
+1552,1,Allison Hill,donaldgarcia@example.net,New Roberttown,North,2025/11/05,Toys,Building Blocks,5,57.65,288.25
+1209,38,Jeremy Lowe,yleon@example.net,Lake Christopher,West,25-05-2025,Home & Kitchen,LED Lamp,2,121.03,242.06
+1421,7,Rodney Trujillo,nadams@example.net,Jasonfort,North,16-04-2025,Home & Kitchen,Throw Blanket,2,79.63,159.26
+1343,35,Michelle Harmon,michaeljones@example.net,Cindyville,East,05/16/2026,Books,Mystery Novel,5,11.6,58
+1584,9,Brenda Snyder PhD,hernandezernest@example.net,Carlsonfurt,North,2025/04/17,Toys,Plush Toy,5,177.13,885.65
+1444,27,Michael Farrell,dking@example.org,Calderonton,East,18-08-2025,Apparel,Wool Socks,3,57.9,173.7
+1244,26,Elizabeth Alvarado,josephpreston@example.net,West Juan,Central,01/08/2026,Electronics,USB-C Hub,5,137.23,686.15
+1130,36,Eric Ortiz,jterry@example.org,South Elizabeth,North,2026/01/22,Home & Kitchen,Non-Stick Pan,2,116.5,233
+1429,1,Allison Hill,donaldgarcia@example.net,New Roberttown,North,05-01-2026,Apparel,Wool Socks,5,87.07,435.35
+1217,20,Tammy Allison,richardolson@example.com,East Nicholasfurt,Central,04/26/2026,Home & Kitchen,Cutting Board,4,95.03,380.12
+1050,7,Rodney Trujillo,nadams@example.net,Port Ronaldburgh,West,2026-01-27,Sports,Resistance Bands,2,164.23,328.46
+1520,13,Keith Miller,wcabrera@example.net,East Donna,North,08-10-2025,Sports,Jump Rope,4,128.9,1262.3
+1195,38,Jeremy Lowe,yleon@example.net,Lake Christopher,West,2026-02-15,Sports,Water Bottle,3,48.21,144.63
+1487,14,Joseph Obrien,sarahcampos@example.net,Lake Larry,North,2025-09-13,Home & Kitchen,Throw Blanket,1,145.48,145.48
+1535,22,Kevin Shaw,brianromero@example.org,New Carlosbury,Central,04/02/2025,Home & Kitchen,Non-Stick Pan,3,86.99,260.97
+1219,17,Laura Sanchez,maguirre@example.org,Lake Ryanchester,Central,2025/02/23,Home & Kitchen,Cutting Board,1,143.72,143.72
+1271,32,Julia Torres,jeffreykeller@example.com,Joshualand,East,2025-01-24,Sports,Jump Rope,4,193.5,774
+1553,39,Frances Cardenas,emilywalker@example.org,North Brandon,North,2025/05/21,Electronics,Phone Charger,-5,27.96,-139.8
+1445,5,Brian Ramirez,francisco53@example.net,Jacquelineland,South,2026-01-17,BOOKS,Mystery Novel,2,48.52,97.04
+1577,30,Justin Baxter,sarayoung@example.org,South Angel,West,2025/12/06,Toys,Remote Car,4,27.23,108.92
+1542,28,Mandy Green,barnold@example.net,North Charlesberg,North,2026/02/18,Sports,Tennis Racket,1,12.36,12.36
+1220,34,Jessica Joyce,cruzbarbara@example.com,Lake Ryanhaven,South,08-05-2025,Electronics,USB-C Hub,3,92.62,277.86
+1000,23,Laura Riley,harveyrobert@example.net,Sarahborough,West,2025-09-28,Toys,Board Game,5,29.34,146.7
+1545,25,Shirley Suarez,justin78@example.net,Cherylhaven,West,11/10/2025,Electronics,Wireless Mouse,3,189.95,569.85
+1066,7,Rodney Trujillo,nadams@example.net,Port Ronaldburgh,West,03/12/2026,Apparel,Baseball Cap,4,14.79,59.16
+1459,39,Frances Cardenas,emilywalker@example.org,North Brandon,North,02/11/2025,Home & Kitchen,Non-Stick Pan,1,143.68,143.68
+1047,3,Tyler Rogers,jamesmichael@example.com,Lindsaymouth,East,01/02/2026,Toys,Puzzle Set,1,73.97,73.97
+1383,30,Justin Baxter,sarayoung@example.org,South Angel,West,2025/07/31,Home & Kitchen,LED Lamp,-1,90.44,-90.44
+1476,37,Carrie Carroll,akelley@example.com,Jasonshire,North,2025/07/12,Books,Self-Help Guide,2,100.64,201.28
+1272,14,Joseph Obrien,sarahcampos@example.net,Lake Larry,North,2025-12-28,Electronics,Bluetooth Speaker,4,121.52,486.08
+1512,18,Amy Valdez,brownjessica@example.org,East James,Central,02/17/2026,Books,Biography,4,12.56,50.24
+1243,23,Laura Riley,harveyrobert@example.net,Sarahborough,West,22-03-2026,Toys,Building Blocks,1,135.88,135.88
+1090,35,Michelle Harmon,michaeljones@example.net,Cindyville,East,2026/05/11,Sports,Jump Rope,3,67.85,203.55
+1049,2,Lance Hoffman,lrobinson@example.com,Port Lindachester,North,03-07-2025,Sports,Resistance Bands,3,36.04,108.12
+1450,23,Laura Riley,harveyrobert@example.net,Sarahborough,West,10-01-2025,Electronics,Webcam,3,25.27,75.81
+1214,34,Jessica Joyce,cruzbarbara@example.com,Lake Ryanhaven,South,08-02-2025,Books,Cookbook,5,78.46,392.3
+1587,33,Martin Ross,sheila14@example.org,Benjaminchester,South,03-11-2025,Toys,Plush Toy,2,44.17,88.34
+1267,9,Brenda Snyder PhD,hernandezernest@example.net,Carlsonfurt,North,2026-01-15,Home & Kitchen,Non-Stick Pan,4,28.89,115.56
+1103,29,Lauren Hernandez,bobbydiaz@example.org,Jasonbury,South,12/15/2025,Electronics,Bluetooth Speaker,4,27.25,109
+1008,30,Justin Baxter,sarayoung@example.org,South Angel,West,27-05-2025,Apparel,Denim Jacket,5,110.1,550.5
+1564,11,Jesse Mckay,teresa28@example.org,Meaganhaven,West,04/26/2025,Toys,Building Blocks,2,25.22,50.44
+1067,16,Crystal Whitehead,chad34@example.net,Lewisberg,South,2025/05/05,Apparel,Wool Socks,5,197.64,988.2
+1197,23,Laura Riley,harveyrobert@example.net,Sarahborough,West,12/26/2025,Apparel,Cotton T-Shirt,2,54.91,171.92
+1510,7,Rodney Trujillo,nadams@example.net,Jasonfort,North,2025-04-19,Home & Kitchen,Cutting Board,3,176.19,528.57
+1381,38,Jeremy Lowe,yleon@example.net,Lake Christopher,West,05/28/2026,Home & Kitchen,Coffee Maker,4,25.39,101.56
+1035,40,Patricia Gibson,jennifercruz@example.com,East Diana,East,2025/03/25,Toys,Plush Toy,5,106.94,534.7
+1371,39,Frances Cardenas,emilywalker@example.org,North Brandon,North,20-05-2025,Home & Kitchen,Cutting Board,2,98.41,196.82
+1591,10,Kendra Maddox DVM,frazierdanny@example.net,Kaylamouth,Central,2025-02-24,Apparel,Running Shoes,2,196.79,393.58
+1435,28,Mandy Green,barnold@example.net,North Charlesberg,North,2025-09-02,Apparel,Cotton T-Shirt,4,27.62,110.48
+1175,24,Derek Anderson,stephen10@example.com,North Amandahaven,South,2025/06/06,Electronics,Wireless Mouse,1,23.18,23.18
+1353,22,Kevin Shaw,brianromero@example.org,New Carlosbury,Central,2025-04-08,Apparel,Denim Jacket,5,97.72,488.6
+1458,30,Justin Baxter,sarayoung@example.org,South Angel,West,2025-09-29,Electronics,USB-C Hub,3,166.15,498.45
+1480,34,Jessica Joyce,cruzbarbara@example.com,Lake Ryanhaven,South,2026-01-09,Home & Kitchen,LED Lamp,5,24.7,123.5
+1319,35,Michelle Harmon,michaeljones@example.net,Cindyville,East,17-05-2025,Electronics,USB-C Hub,5,81.65,408.25
+1093,23,Laura Riley,harveyrobert@example.net,Sarahborough,West,22-09-2025,Home & Kitchen,Cutting Board,3,113.38,340.14
+1298,15,Jessica Holmes,wrightcaleb@example.org,New Jeffrey,South,02/08/2025,Sports,Resistance Bands,1,199.45,199.45
+1073,27,Michael Farrell,dking@example.org,Calderonton,East,2025/12/05,SPORTS,Yoga Mat,2,167.41,334.82
+1307,8,Judy Baker,julieryan@example.net,Hurstfurt,Central,22-04-2026,Apparel,Wool Socks,5,185.01,925.05
+1378,24,Derek Anderson,stephen10@example.com,North Amandahaven,South,2025-03-29,Apparel,Running Shoes,2,131.16,262.32
+1451,34,Jessica Joyce,cruzbarbara@example.com,Lake Ryanhaven,South,2025/09/01,Sports,Yoga Mat,2,143.77,287.54
+1579,7,Rodney Trujillo,nadams@example.net,Jasonfort,North,02/16/2025,Sports,Resistance Bands,4,25.86,103.44
+1489,32,Julia Torres,jeffreykeller@example.com,Joshualand,East,23-01-2026,Books,Sci-Fi Anthology,1,166.62,166.62
+1496,32,Julia Torres,jeffreykeller@example.com,Joshualand,East,2025-06-07,Home & Kitchen,Coffee Maker,4,22.09,88.36
+1310,36,Eric Ortiz,jterry@example.org,South Elizabeth,North,04/28/2026,Apparel,Baseball Cap,1,107.47,107.47
+1229,40,Patricia Gibson,jennifercruz@example.com,East Diana,East,12/28/2025,Books,Sci-Fi Anthology,2,134.55,269.1
+1110,15,Jessica Holmes,wrightcaleb@example.org,New Jeffrey,South,23-10-2025,Toys,Board Game,1,139.04,139.04
+1043,4,Jamie Arnold,barbara10@example.net,Port Keith,South,2025/04/05,Home & Kitchen,Coffee Maker,1,70.04,70.04
+1572,18,Amy Valdez,brownjessica@example.org,East James,Central,02/21/2025,Books,Sci-Fi Anthology,4,164.34,657.36
+1590,27,Michael Farrell,dking@example.org,Calderonton,East,2025/10/20,Electronics,Phone Charger,1,9.93,9.93
+1009,38,Jeremy Lowe,yleon@example.net,Lake Christopher,West,2026/03/15,Home & Kitchen,Non-Stick Pan,2,104.36,208.72
+1326,37,Carrie Carroll,akelley@example.com,Jasonshire,North,23-11-2025,Apparel,Running Shoes,2,197.21,394.42
+1157,32,Julia Torres,jeffreykeller@example.com,Joshualand,East,2025-04-29,APPAREL,Baseball Cap,2,80.79,161.58
+1306,37,Carrie Carroll,akelley@example.com,Jasonshire,North,12-01-2025,Toys,Remote Car,2,17.11,34.22
+1406,19,Donald Wright,ramosmichelle@example.net,North Deniseside,North,24-10-2025,Books,Mystery Novel,2,192.74,385.48
+1407,27,Michael Farrell,dking@example.org,Calderonton,East,02-03-2025,Toys,Puzzle Set,2,53.69,107.38
+1092,25,Shirley Suarez,justin78@example.net,Cherylhaven,West,2025-12-11,Sports,Water Bottle,2,100.07,200.14
+1132,10,Kendra Maddox DVM,frazierdanny@example.net,Kaylamouth,Central,2026-05-23,Apparel,Baseball Cap,5,69.74,348.7
+1085,20,Tammy Allison,richardolson@example.com,East Nicholasfurt,Central,2026/01/20,Toys,Puzzle Set,1,120.46,120.46
+1028,16,Crystal Whitehead,chad34@example.net,Lewisberg,South,2025/06/20,Sports,Tennis Racket,2,173.61,347.22
+1075,25,Shirley Suarez,justin78@example.net,Cherylhaven,WEST,03/06/2026,Sports,Resistance Bands,3,89.99,269.97
+1363,7,Rodney Trujillo,nadams@example.net,Jasonfort,North,2025-05-16,Apparel,Wool Socks,4,113.61,454.44
+1433,35,Michelle Harmon,michaeljones@example.net,Cindyville,East,06-06-2025,Electronics,Bluetooth Speaker,1,104.7,104.7
+1262,37,Carrie Carroll,akelley@example.com,Jasonshire,North,2025-02-12,Electronics,Wireless Mouse,5,56.61,283.05
+1322,18,Amy Valdez,brownjessica@example.org,East James,Central,2025-07-13,Electronics,Webcam,5,154.38,771.9
+1483,19,Donald Wright,ramosmichelle@example.net,North Deniseside,North,05/11/2025,Toys,Building Blocks,5,81.36,406.8
+1370,26,Elizabeth Alvarado,josephpreston@example.net,West Juan,Central,2025/12/07,Home & Kitchen,LED Lamp,3,88.97,266.91
+1303,13,Keith Miller,wcabrera@example.net,East Donna,North,2025/06/29,Sports,Jump Rope,3,21.91,99.08
+1293,35,Michelle Harmon,michaeljones@example.net,Cindyville,East,05-10-2025,Apparel,Cotton T-Shirt,5,149.47,747.35
+1065,25,Shirley Suarez,justin78@example.net,Cherylhaven,West,2026/05/22,Apparel,Denim Jacket,1,179.07,179.07
+1022,3,Tyler Rogers,jamesmichael@example.com,Lindsaymouth,East,2025-12-05,Books,Cookbook,3,135.45,406.35
+1124,11,Jesse Mckay,teresa28@example.org,Meaganhaven,West,2025-11-15,Books,Sci-Fi Anthology,1,48.82,48.82
+1589,21,Jordan Henderson,smoore@example.org,New Jillton,South,29-04-2025,Books,Sci-Fi Anthology,5,116.27,581.35
+1210,6,Nicholas Martin,onelson@example.net,Lake Mark,SOUTH,2025/11/14,Toys,Remote Car,2,135.67,271.34
+1331,4,Jamie Arnold,barbara10@example.net,Port Keith,South,2026/02/27,Books,Biography,2,80.74,161.48
+1082,13,Keith Miller,wcabrera@example.net,East Donna,North,01/21/2025,Apparel,Denim Jacket,4,135.54,542.16
+1505,11,Jesse Mckay,teresa28@example.org,Meaganhaven,West,08/05/2025,Apparel,Cotton T-Shirt,4,20.28,81.12
+1107,28,Mandy Green,barnold@example.net,North Charlesberg,North,2025-11-09,Books,Mystery Novel,2,126.98,253.96
+1455,26,Elizabeth Alvarado,josephpreston@example.net,West Juan,Central,01-12-2025,Sports,Water Bottle,2,19.56,39.12
+1245,29,Lauren Hernandez,bobbydiaz@example.org,Jasonbury,South,02/05/2025,Electronics,USB-C Hub,3,75.62,226.86
+1345,10,Kendra Maddox DVM,frazierdanny@example.net,Kaylamouth,Central,01/10/2025,Books,Sci-Fi Anthology,3,16.79,50.37
+1402,16,Crystal Whitehead,chad34@example.net,Lewisberg,South,2025-11-01,Sports,Water Bottle,3,173.13,519.39
+1058,27,Michael Farrell,dking@example.org,Calderonton,East,2025/12/01,Toys,Remote Car,5,29.82,149.1
+1530,16,Crystal Whitehead,chad34@example.net,Lewisberg,South,2025/02/28,Toys,Remote Car,2,145.65,291.3
+1169,2,Lance Hoffman,lrobinson@example.com,Port Lindachester,North,2025/03/04,Sports,Tennis Racket,1,100.6,100.6
+1212,12,Phillip Ryan,georgetracy@example.org,Natashaport,North,08-08-2025,Sports,Resistance Bands,2,200,400
+1488,4,Jamie Arnold,barbara10@example.net,Port Keith,South,2026/01/31,Toys,Board Game,2,177.49,354.98
+1554,8,Judy Baker,julieryan@example.net,Hurstfurt,Central,2025/04/19,Apparel,Baseball Cap,2,156.7,313.4
+1060,1,Allison Hill,donaldgarcia@example.net,New Roberttown,North,08-11-2025,Apparel,Wool Socks,5,123.3,616.5
+1573,6,Nicholas Martin,onelson@example.net,Lake Mark,South,2026/04/16,Books,Sci-Fi Anthology,1,172.03,172.03
+1052,26,Elizabeth Alvarado,josephpreston@example.net,West Juan,Central,03-12-2025,Electronics,Bluetooth Speaker,3,130.09,390.27
+1565,38,Jeremy Lowe,yleon@example.net,Lake Christopher,West,2026/05/10,Apparel,Baseball Cap,4,156.94,627.76
+1080,27,Michael Farrell,dking@example.org,Calderonton,East,2025-09-16,Sports,Yoga Mat,5,15.16,75.8
+1095,16,Crystal Whitehead,chad34@example.net,Lewisberg,South,2026/05/03,Sports,Yoga Mat,1,62.38,62.38
+1493,2,Lance Hoffman,lrobinson@example.com,Port Lindachester,North,03/18/2026,Books,Sci-Fi Anthology,2,15.44,30.88
+1504,3,Tyler Rogers,jamesmichael@example.com,Lindsaymouth,East,05/30/2026,Electronics,Webcam,2,190.07,380.14
+1517,34,Jessica Joyce,cruzbarbara@example.com,Lake Ryanhaven,South,2026-01-18,,Cookbook,1,65.67,65.67
+1329,25,Shirley Suarez,justin78@example.net,Cherylhaven,West,2025/11/23,Sports,Resistance Bands,3,78.41,235.23
+1466,37,Carrie Carroll,akelley@example.com,Jasonshire,North,2026/03/20,Sports,Yoga Mat,4,138.23,552.92
+1471,32,Julia Torres,jeffreykeller@example.com,Joshualand,East,19-12-2025,Sports,Water Bottle,2,10.08,20.16
+1588,40,Patricia Gibson,jennifercruz@example.com,East Diana,East,25-10-2025,Toys,Puzzle Set,2,103.26,206.52
+1468,10,Kendra Maddox DVM,frazierdanny@example.net,Kaylamouth,Central,02/05/2025,Toys,Remote Car,4,85.34,341.36
+1597,39,Frances Cardenas,emilywalker@example.org,North Brandon,North,07/21/2025,Home & Kitchen,LED Lamp,2,196.77,393.54
+1465,6,Nicholas Martin,onelson@example.net,Lake Mark,South,2025-12-06,Electronics,Webcam,1,37.76,37.76
+1481,20,Tammy Allison,richardolson@example.com,East Nicholasfurt,Central,11/27/2025,Apparel,Wool Socks,4,131.59,526.36
+1003,25,Shirley Suarez,justin78@example.net,Cherylhaven,West,2025/10/12,Toys,Remote Car,2,77.19,154.38
+1309,9,Brenda Snyder PhD,hernandezernest@example.net,Carlsonfurt,North,05/05/2026,Sports,Jump Rope,3,86.09,258.27
+1246,37,Carrie Carroll,akelley@example.com,Jasonshire,North,02/03/2025,Toys,Board Game,3,77.54,232.62
+1449,13,Keith Miller,wcabrera@example.net,East Donna,North,09/09/2025,Electronics,Webcam,1,50.43,50.43
+1176,7,Rodney Trujillo,nadams@example.net,Port Ronaldburgh,West,01/17/2026,Books,Mystery Novel,5,191.54,957.7
+1180,18,Amy Valdez,brownjessica@example.org,East James,Central,2025/08/20,Books,Biography,5,136.62,683.1
+1507,5,Brian Ramirez,francisco53@example.net,Jacquelineland,South,2025/03/31,Books,Sci-Fi Anthology,5,68.59,342.95
+1411,6,Nicholas Martin,onelson@example.net,Lake Mark,South,15-04-2026,Electronics,Phone Charger,4,47.48,189.92
+1490,37,Carrie Carroll,akelley@example.com,Jasonshire,North,08/19/2025,Sports,Yoga Mat,1,62.51,62.51
+1418,6,Nicholas Martin,onelson@example.net,Lake Mark,South,2025-04-08,Apparel,Wool Socks,1,30.88,30.88
+1128,18,Amy Valdez,brownjessica@example.org,East James,Central,01-03-2026,Books,Self-Help Guide,1,60.15,60.15
+1264,20,Tammy Allison,richardolson@example.com,East Nicholasfurt,Central,05/10/2026,Toys,Board Game,3,93.44,280.32
+1039,23,Laura Riley,harveyrobert@example.net,Sarahborough,West,03/12/2025,Home & Kitchen,Throw Blanket,2,90.45,180.9
+1417,11,Jesse Mckay,teresa28@example.org,Meaganhaven,West,2025/02/23,Toys,Remote Car,2,88.7,177.4
+1300,37,Carrie Carroll,akelley@example.com,Jasonshire,North,20-04-2025,Home & Kitchen,LED Lamp,5,107.24,536.2
+1492,11,Jesse Mckay,teresa28@example.org,Meaganhaven,West,2025-03-18,Home & Kitchen,Cutting Board,5,179.18,895.9
+1193,27,Michael Farrell,dking@example.org,Calderonton,East,2025-10-24,Sports,Yoga Mat,3,38.52,115.56
+1495,19,Donald Wright,ramosmichelle@example.net,North Deniseside,North,11/01/2025,Electronics,Wireless Mouse,4,116.5,466
+1192,30,Justin Baxter,sarayoung@example.org,South Angel,West,21-03-2025,Books,Sci-Fi Anthology,5,83.86,419.3
+1089,30,Justin Baxter,sarayoung@example.org,South Angel,West,2025/06/06,APPAREL,Baseball Cap,3,125.1,375.3
+1549,3,Tyler Rogers,,Lindsaymouth,East,20-01-2026,Books,Biography,1,120.82,120.82
+1499,17,Laura Sanchez,maguirre@example.org,Lake Ryanchester,Central,2025/04/04,Apparel,Running Shoes,4,77.03,308.12
+1508,18,Amy Valdez,brownjessica@example.org,East James,Central,2026-04-15,Toys,Plush Toy,5,106.9,534.5
+1134,27,Michael Farrell,dking@example.org,Calderonton,East,2025-06-08,Sports,Water Bottle,3,126.54,379.62
+1379,3,Tyler Rogers,jamesmichael@example.com,Lindsaymouth,East,14-02-2026,Sports,Yoga Mat,1,24.23,24.23
+1140,25,Shirley Suarez,justin78@example.net,Cherylhaven,West,2025/09/04,Books,Cookbook,2,94.92,189.84
+1424,40,Patricia Gibson,jennifercruz@example.com,East Diana,East,03/30/2026,Electronics,Wireless Mouse,2,151.73,303.46
+1324,39,Frances Cardenas,emilywalker@example.org,North Brandon,North,02/19/2025,Toys,Building Blocks,4,90.6,362.4
+1266,39,Frances Cardenas,emilywalker@example.org,North Brandon,North,28-05-2025,Toys,Remote Car,3,195.2,585.6
+1360,38,Jeremy Lowe,yleon@example.net,Lake Christopher,West,2026-01-25,Books,Self-Help Guide,2,144.06,288.12
+1052,26,Elizabeth Alvarado,josephpreston@example.net,West Juan,Central,03-12-2025,Electronics,Bluetooth Speaker,3,130.09,390.27
+1165,12,Phillip Ryan,georgetracy@example.org,Natashaport,North,2025-04-23,Apparel,Cotton T-Shirt,3,159.05,477.15
+1332,17,Laura Sanchez,maguirre@example.org,Lake Ryanchester,Central,28-07-2025,Toys,Building Blocks,4,170.19,680.76
+1452,6,Nicholas Martin,onelson@example.net,Lake Mark,South,02/14/2025,Books,Sci-Fi Anthology,3,94.4,283.2
+1023,14,Joseph Obrien,sarahcampos@example.net,Lake Larry,North,2025/05/16,Apparel,Wool Socks,4,42.13,168.52
+1232,17,Laura Sanchez,maguirre@example.org,Lake Ryanchester,Central,17-01-2025,Electronics,Bluetooth Speaker,2,147.92,295.84
+1551,8,Judy Baker,julieryan@example.net,Hurstfurt,Central,2025/09/16,Toys,Puzzle Set,2,140.56,281.12
+1547,32,Julia Torres,jeffreykeller@example.com,Joshualand,East,01/03/2026,Apparel,Wool Socks,1,49.54,49.54
+1184,14,Joseph Obrien,sarahcampos@example.net,Lake Larry,North,2026/01/21,Sports,Water Bottle,2,77.16,154.32
+1405,4,Jamie Arnold,barbara10@example.net,Port Keith,South,26-12-2025,Books,Biography,2,68.11,136.22
+1265,4,Jamie Arnold,barbara10@example.net,Port Keith,South,2025/06/11,Sports,Tennis Racket,4,44.78,179.12
+1105,37,Carrie Carroll,akelley@example.com,Jasonshire,North,2025-11-08,Apparel,Cotton T-Shirt,5,154.07,770.35
+1342,32,Julia Torres,jeffreykeller@example.com,Joshualand,East,2026/05/18,Apparel,Running Shoes,2,32.29,64.58
+1021,36,Eric Ortiz,jterry@example.org,South Elizabeth,North,08/24/2025,Electronics,Wireless Mouse,1,49.64,49.64
+1119,22,Kevin Shaw,brianromero@example.org,New Carlosbury,Central,2026/02/26,Home & Kitchen,LED Lamp,5,12.16,60.8
+1189,4,Jamie Arnold,barbara10@example.net,Port Keith,South,01/08/2025,Home & Kitchen,Non-Stick Pan,2,154.01,308.02
+1135,26,Elizabeth Alvarado,josephpreston@example.net,West Juan,Central,24-03-2025,Toys,Plush Toy,4,191.06,764.24
+1032,4,Jamie Arnold,barbara10@example.net,Port Keith,South,2025/02/21,Books,Biography,2,16.09,32.18
+1118,31,Timothy Pham,josephcobb@example.org,Brennanfort,East,2025/12/23,Home & Kitchen,Throw Blanket,1,172.26,172.26
+1249,8,Judy Baker,julieryan@example.net,Hurstfurt,Central,26-09-2025,Toys,Board Game,2,199.29,398.58
+1389,5,Brian Ramirez,francisco53@example.net,Jacquelineland,South,04/15/2025,Home & Kitchen,Throw Blanket,2,94.22,188.44
+1112,18,Amy Valdez,brownjessica@example.org,East James,Central,2025-05-26,Electronics,USB-C Hub,3,121.03,363.09
+1020,29,Lauren Hernandez,bobbydiaz@example.org,Jasonbury,South,05/04/2025,Apparel,Cotton T-Shirt,3,9.1,27.3
+1183,26,Elizabeth Alvarado,josephpreston@example.net,West Juan,Central,03/13/2025,Toys,Building Blocks,1,150.49,150.49
+1247,5,Brian Ramirez,francisco53@example.net,Jacquelineland,South,21-05-2025,Sports,Water Bottle,3,53.67,161.01
+1374,13,Keith Miller,wcabrera@example.net,East Donna,North,2025-07-04,Toys,Board Game,2,90.5,181
+1376,16,Crystal Whitehead,chad34@example.net,Lewisberg,South,09/16/2025,Toys,Board Game,4,19.42,77.68
+1561,3,Tyler Rogers,jamesmichael@example.com,Lindsaymouth,East,01/10/2025,Toys,Puzzle Set,3,74.72,224.16
+1532,38,Jeremy Lowe,yleon@example.net,Lake Christopher,West,14-07-2025,Toys,Puzzle Set,5,129.47,647.35
+1337,25,Shirley Suarez,justin78@example.net,Cherylhaven,West,23-04-2026,Home & Kitchen,Throw Blanket,3,105,315
+1544,1,Allison Hill,donaldgarcia@example.net,New Roberttown,North,09/12/2025,Toys,Remote Car,3,30.14,90.42
+1289,16,Crystal Whitehead,chad34@example.net,Lewisberg,South,13-10-2025,Apparel,Running Shoes,-3,142.46,-427.38
+1091,16,Crystal Whitehead,chad34@example.net,Lewisberg,South,30-03-2025,Sports,Resistance Bands,4,116.12,464.48
+1081,23,Laura Riley,harveyrobert@example.net,Sarahborough,West,2025-08-18,Toys,Building Blocks,1,190.17,190.17
+1228,32,Julia Torres,jeffreykeller@example.com,Joshualand,East,01/17/2025,Toys,Puzzle Set,3,88.7,266.1
+1548,9,Brenda Snyder PhD,hernandezernest@example.net,Carlsonfurt,North,2025-08-05,Books,Biography,2,29.02,58.04
+1263,14,Joseph Obrien,sarahcampos@example.net,Lake Larry,North,2026-03-03,Sports,Jump Rope,3,130.17,390.51
+1387,12,Phillip Ryan,georgetracy@example.org,Natashaport,North,2026/03/19,Electronics,Phone Charger,2,92.67,185.34
+1084,39,Frances Cardenas,emilywalker@example.org,North Brandon,North,04/28/2025,Home & Kitchen,Coffee Maker,5,10.01,50.05
+1350,26,Elizabeth Alvarado,josephpreston@example.net,West Juan,Central,04/16/2026,Toys,Puzzle Set,3,138.39,415.17
+1314,33,Martin Ross,sheila14@example.org,Benjaminchester,South,2026/03/02,Books,Mystery Novel,5,95.16,475.8
+1412,28,Mandy Green,barnold@example.net,North Charlesberg,North,2025/08/05,Home & Kitchen,Throw Blanket,3,70.86,212.58
+1434,14,Joseph Obrien,sarahcampos@example.net,Lake Larry,North,09-06-2025,SPORTS,Jump Rope,1,65.48,65.48
+1122,32,Julia Torres,jeffreykeller@example.com,Joshualand,East,2026-03-29,Apparel,Running Shoes,5,30.55,152.75
+1528,24,Derek Anderson,stephen10@example.com,North Amandahaven,South,17-10-2025,Toys,Building Blocks,4,17.45,69.8
+1583,36,Eric Ortiz,jterry@example.org,South Elizabeth,North,2026/03/20,Books,Cookbook,5,38.86,194.3
+1257,34,Jessica Joyce,cruzbarbara@example.com,Lake Ryanhaven,South,12/19/2025,Books,Biography,2,154.72,309.44
+1186,6,Nicholas Martin,onelson@example.net,Lake Mark,South,2025/10/06,Toys,Board Game,4,123.38,493.52
+1203,38,Jeremy Lowe,yleon@example.net,Lake Christopher,West,2025/02/12,Books,Cookbook,3,122.98,368.94
+1046,24,,stephen10@example.com,North Amandahaven,South,2025/06/01,Apparel,Cotton T-Shirt,3,76.11,228.33
+1261,33,Martin Ross,sheila14@example.org,Benjaminchester,South,06/22/2025,Apparel,Baseball Cap,5,70.84,354.2
+1594,36,Eric Ortiz,jterry@example.org,South Elizabeth,North,02/03/2026,Books,Self-Help Guide,1,185.66,185.66
+1237,13,Keith Miller,wcabrera@example.net,East Donna,North,20-10-2025,Electronics,Bluetooth Speaker,3,29.27,87.81
+1559,19,Donald Wright,ramosmichelle@example.net,North Deniseside,North,2025/09/28,Electronics,Wireless Mouse,2,175.46,350.92
+1148,29,Lauren Hernandez,bobbydiaz@example.org,Jasonbury,South,04-02-2025,Toys,Puzzle Set,1,182.38,182.38
+1538,25,Shirley Suarez,justin78@example.net,Cherylhaven,West,2025/11/02,,USB-C Hub,2,198.51,397.02
+1375,19,Donald Wright,ramosmichelle@example.net,North Deniseside,North,2025/03/12,Toys,Board Game,2,128.5,257
+1301,9,Brenda Snyder PhD,hernandezernest@example.net,Carlsonfurt,North,25-04-2026,Apparel,Cotton T-Shirt,3,36.69,110.07
+1395,12,Phillip Ryan,georgetracy@example.org,Natashaport,North,2025/06/20,Home & Kitchen,Non-Stick Pan,2,66.34,132.68
+1525,9,Brenda Snyder PhD,hernandezernest@example.net,Carlsonfurt,North,2025-06-27,Apparel,Running Shoes,5,161.99,809.95
+1114,18,Amy Valdez,brownjessica@example.org,East James,Central,2026/05/28,Sports,Yoga Mat,5,12.77,63.85
+1200,31,Timothy Pham,josephcobb@example.org,Brennanfort,East,29-03-2026,Home & Kitchen,Cutting Board,1,73.63,73.63
+1187,27,Michael Farrell,dking@example.org,Calderonton,East,10/07/2025,Books,Mystery Novel,3,88.83,266.49
+1076,2,Lance Hoffman,lrobinson@example.com,Port Lindachester,North,03-02-2026,Toys,Board Game,2,168.9,337.8
+1396,29,Lauren Hernandez,bobbydiaz@example.org,Jasonbury,South,24-02-2025,Electronics,Webcam,2,43.05,86.1
+1334,5,Brian Ramirez,francisco53@example.net,Jacquelineland,South,07/12/2025,Sports,Resistance Bands,3,64.12,192.36
+1241,7,Rodney Trujillo,nadams@example.net,Jasonfort,North,23-03-2025,Toys,Remote Car,3,91.95,275.85
+1276,36,Eric Ortiz,jterry@example.org,South Elizabeth,North,2025-10-14,Apparel,Cotton T-Shirt,4,77.77,311.08
+1457,21,Jordan Henderson,smoore@example.org,New Jillton,South,2026-02-21,Books,Self-Help Guide,2,93.12,186.24
+1278,3,Tyler Rogers,jamesmichael@example.com,Lindsaymouth,East,2025-02-16,Apparel,Running Shoes,4,106.27,425.08
+1133,7,Rodney Trujillo,nadams@example.net,Port Ronaldburgh,West,2026-03-27,Books,Sci-Fi Anthology,1,145.88,145.88
+1282,27,Michael Farrell,dking@example.org,Calderonton,East,2025-11-12,Books,Sci-Fi Anthology,3,193.58,580.74
+1018,36,Eric Ortiz,jterry@example.org,South Elizabeth,North,19-06-2025,Books,Biography,4,193.05,772.2
+1464,17,Laura Sanchez,maguirre@example.org,Lake Ryanchester,Central,2025-03-18,Electronics,USB-C Hub,4,162.81,651.24
+1502,35,Michelle Harmon,michaeljones@example.net,Cindyville,East,02/28/2026,Books,Mystery Novel,4,164.59,658.36
+1593,3,Tyler Rogers,jamesmichael@example.com,Lindsaymouth,East,2026/01/03,Electronics,Phone Charger,5,173.64,868.2
+1393,12,Phillip Ryan,georgetracy@example.org,Natashaport,North,01/18/2026,Books,Sci-Fi Anthology,4,121.3,485.2
+1207,22,Kevin Shaw,brianromero@example.org,New Carlosbury,Central,23-02-2025,Electronics,Bluetooth Speaker,1,113.8,113.8
+1308,20,Tammy Allison,richardolson@example.com,East Nicholasfurt,Central,01-05-2025,Home & Kitchen,Cutting Board,2,47.73,95.46
+1580,40,Patricia Gibson,jennifercruz@example.com,East Diana,East,07/20/2025,Electronics,Webcam,2,94.12,188.24
+1416,18,Amy Valdez,brownjessica@example.org,East James,Central,06-04-2025,Home & Kitchen,Coffee Maker,3,134.58,403.74
+1338,32,Julia Torres,jeffreykeller@example.com,Joshualand,East,2026-04-23,Toys,Board Game,3,183.29,549.87
+1019,35,Michelle Harmon,michaeljones@example.net,Cindyville,East,25-07-2025,Sports,Water Bottle,4,180.42,721.68
+1077,9,Brenda Snyder PhD,hernandezernest@example.net,Carlsonfurt,North,2025/01/28,Books,Biography,1,21.37,21.37
+1078,28,Mandy Green,barnold@example.net,North Charlesberg,North,2025/05/19,Apparel,Cotton T-Shirt,3,78.93,236.79
+1269,40,Patricia Gibson,jennifercruz@example.com,East Diana,East,03/05/2026,Apparel,Running Shoes,5,145.62,728.1
+1201,5,Brian Ramirez,francisco53@example.net,Jacquelineland,South,2025/11/14,Sports,Yoga Mat,1,76.9,76.9
+1143,28,Mandy Green,barnold@example.net,North Charlesberg,North,2025/09/14,Home & Kitchen,Non-Stick Pan,4,171.4,685.6
+1287,36,Eric Ortiz,jterry@example.org,South Elizabeth,North,2025/11/29,Books,Sci-Fi Anthology,3,191.55,574.65
+1083,37,Carrie Carroll,akelley@example.com,Jasonshire,North,2025/08/12,Toys,Remote Car,3,37.72,113.16
+1179,10,Kendra Maddox DVM,frazierdanny@example.net,Kaylamouth,Central,05/09/2026,Electronics,Bluetooth Speaker,5,76.67,383.35
+1111,17,Laura Sanchez,maguirre@example.org,Lake Ryanchester,Central,2025/07/22,Electronics,Phone Charger,2,131.29,262.58
+1555,34,Jessica Joyce,cruzbarbara@example.com,Lake Ryanhaven,South,26-07-2025,Toys,Board Game,3,36.27,108.81
+1578,15,Jessica Holmes,wrightcaleb@example.org,New Jeffrey,South,03-01-2025,Home & Kitchen,Throw Blanket,5,106.79,533.95
+1367,20,Tammy Allison,richardolson@example.com,East Nicholasfurt,Central,2025/10/02,Apparel,Cotton T-Shirt,2,89.76,179.52
+1456,13,Keith Miller,wcabrera@example.net,East Donna,North,2025-05-20,Apparel,Cotton T-Shirt,2,92.67,309.03
+1473,38,Jeremy Lowe,yleon@example.net,Lake Christopher,West,08/27/2025,Electronics,USB-C Hub,2,56.97,113.94
+1491,21,Jordan Henderson,smoore@example.org,New Jillton,South,2025-09-25,Electronics,Bluetooth Speaker,2,178.15,356.3
+1339,24,Derek Anderson,stephen10@example.com,North Amandahaven,South,2025/11/17,ELECTRONICS,Phone Charger,2,149.54,299.08
+1137,28,Mandy Green,barnold@example.net,North Charlesberg,North,2025-04-11,Sports,Resistance Bands,3,181.17,543.51
+1368,27,Michael Farrell,dking@example.org,Calderonton,East,2025/11/03,Electronics,Bluetooth Speaker,3,189.12,567.36
+1283,38,Jeremy Lowe,yleon@example.net,Lake Christopher,West,2025-08-22,Books,Sci-Fi Anthology,2,107.23,214.46
+1446,34,Jessica Joyce,cruzbarbara@example.com,Lake Ryanhaven,South,2025/02/17,Electronics,Webcam,3,155.84,467.52
+1569,16,Crystal Whitehead,chad34@example.net,Lewisberg,South,09-05-2026,Toys,Board Game,2,168.61,337.22
+1252,19,Donald Wright,ramosmichelle@example.net,North Deniseside,North,11/04/2025,Toys,Puzzle Set,3,104.21,312.63
+1320,9,Brenda Snyder PhD,hernandezernest@example.net,Carlsonfurt,North,2025-08-17,Electronics,Bluetooth Speaker,4,136.33,545.32
+1004,14,Joseph Obrien,sarahcampos@example.net,Lake Larry,North,2025-10-01,Books,Cookbook,5,147.18,735.9
+1172,39,Frances Cardenas,emilywalker@example.org,North Brandon,North,2026-03-17,Toys,Building Blocks,5,145.56,727.8
+1438,17,Laura Sanchez,maguirre@example.org,Lake Ryanchester,Central,20-06-2025,Apparel,Running Shoes,1,155.43,155.43
+1323,2,Lance Hoffman,lrobinson@example.com,Port Lindachester,North,09/04/2025,Electronics,Wireless Mouse,5,11.55,57.75
+1373,21,Jordan Henderson,smoore@example.org,New Jillton,South,21-01-2026,Sports,Water Bottle,1,186.75,186.75
+1156,20,Tammy Allison,richardolson@example.com,East Nicholasfurt,Central,2026-02-23,Apparel,Cotton T-Shirt,1,64.35,64.35
+1313,14,Joseph Obrien,sarahcampos@example.net,Lake Larry,North,2026-05-16,Books,Sci-Fi Anthology,1,93.42,93.42
+1336,39,Frances Cardenas,emilywalker@example.org,North Brandon,North,2025/07/29,Apparel,Baseball Cap,3,156.23,468.69
+1461,12,Phillip Ryan,georgetracy@example.org,Natashaport,North,2025/02/01,Sports,Jump Rope,5,53.72,268.6
+1497,39,Frances Cardenas,emilywalker@example.org,North Brandon,North,05/07/2026,Electronics,Wireless Mouse,2,38.31,76.62
+1325,35,Michelle Harmon,michaeljones@example.net,Cindyville,East,2025-08-11,,Baseball Cap,3,50.66,151.98
+1567,29,Lauren Hernandez,bobbydiaz@example.org,Jasonbury,South,2025-02-17,Home & Kitchen,Throw Blanket,1,142.39,142.39
+1071,19,Donald Wright,ramosmichelle@example.net,North Deniseside,North,29-08-2025,Home & Kitchen,Throw Blanket,5,20.71,103.55
+1291,37,Carrie Carroll,akelley@example.com,Jasonshire,North,2026/01/24,Home & Kitchen,Non-Stick Pan,3,13.2,39.6
+1102,9,Brenda Snyder PhD,hernandezernest@example.net,Carlsonfurt,North,2026-05-18,Electronics,Phone Charger,3,96.53,289.59
+1240,28,Mandy Green,barnold@example.net,North Charlesberg,North,2025/03/22,Books,Cookbook,5,62.28,311.4
+1131,15,Jessica Holmes,wrightcaleb@example.org,New Jeffrey,South,2026-02-25,Home & Kitchen,LED Lamp,4,80.29,321.16
+1365,39,Frances Cardenas,emilywalker@example.org,North Brandon,North,2025/11/29,Electronics,Bluetooth Speaker,4,80.62,322.48
+1338,32,Julia Torres,jeffreykeller@example.com,Joshualand,East,2026-04-23,Toys,Board Game,3,183.29,549.87
+1498,19,Donald Wright,ramosmichelle@example.net,North Deniseside,North,2025/03/25,Electronics,Bluetooth Speaker,4,96.83,951.36
+1202,19,Donald Wright,ramosmichelle@example.net,North Deniseside,North,2025-03-20,Books,Biography,5,79.97,399.85
+1100,38,Jeremy Lowe,yleon@example.net,Lake Christopher,West,2025-10-17,Apparel,Running Shoes,2,75.37,150.74
+1256,27,Michael Farrell,dking@example.org,Calderonton,East,03/17/2025,Home & Kitchen,Coffee Maker,4,95.84,383.36
+1068,39,Frances Cardenas,emilywalker@example.org,North Brandon,North,2025/11/21,Books,Biography,4,166.96,667.84
+1297,19,Donald Wright,ramosmichelle@example.net,North Deniseside,North,25-11-2025,Toys,Building Blocks,1,132.2,132.2
+1074,25,,justin78@example.net,Cherylhaven,West,2025/01/21,,Yoga Mat,3,63.23,189.69
+1472,39,Frances Cardenas,emilywalker@example.org,North Brandon,North,2025-08-13,Home & Kitchen,Coffee Maker,4,108.24,432.96
+1562,29,Lauren Hernandez,bobbydiaz@example.org,Jasonbury,South,2025-10-02,Home & Kitchen,Throw Blanket,2,27.2,54.4
+1055,21,Jordan Henderson,smoore@example.org,New Jillton,SOUTH,2026-03-23,Sports,Jump Rope,2,54.67,109.34
+1185,21,Jordan Henderson,smoore@example.org,New Jillton,South,2025-03-28,Apparel,Denim Jacket,5,14.7,73.5
+1117,29,Lauren Hernandez,bobbydiaz@example.org,Jasonbury,South,10/12/2025,Books,Sci-Fi Anthology,4,193.97,775.88
+1198,12,Phillip Ryan,georgetracy@example.org,Natashaport,North,2025-06-06,Apparel,Wool Socks,4,152.12,608.48
+1258,9,Brenda Snyder PhD,hernandezernest@example.net,Carlsonfurt,North,2026-03-20,Electronics,Phone Charger,2,64.3,128.6
+1226,14,Joseph Obrien,sarahcampos@example.net,Lake Larry,North,2025/06/03,Electronics,Bluetooth Speaker,2,,127.44
+1188,19,Donald Wright,ramosmichelle@example.net,North Deniseside,North,14-05-2026,Electronics,USB-C Hub,4,,787.88
+1164,39,Frances Cardenas,emilywalker@example.org,North Brandon,North,03-01-2025,Apparel,Denim Jacket,5,53.88,269.4
+1145,19,Donald Wright,ramosmichelle@example.net,North Deniseside,North,2025/01/23,Home & Kitchen,Coffee Maker,5,173.69,868.45
+1524,14,Joseph Obrien,sarahcampos@example.net,Lake Larry,North,2025/10/03,Books,Mystery Novel,1,97.45,97.45
+1422,9,Brenda Snyder PhD,hernandezernest@example.net,Carlsonfurt,North,2025-05-27,Books,Biography,1,124.01,124.01
+1216,16,Crystal Whitehead,chad34@example.net,Lewisberg,South,31-03-2026,Toys,Board Game,2,109.13,218.26
+1352,4,Jamie Arnold,barbara10@example.net,Port Keith,South,01/10/2025,Electronics,Webcam,4,130.76,523.04
+1215,11,Jesse Mckay,teresa28@example.org,Meaganhaven,West,07/05/2025,Toys,Board Game,1,85.12,85.12
+1312,33,Martin Ross,sheila14@example.org,Benjaminchester,South,07/27/2025,Apparel,Running Shoes,5,91.16,455.8
+1087,37,Carrie Carroll,akelley@example.com,Jasonshire,North,12-02-2025,Books,Sci-Fi Anthology,3,18.45,55.35
+1560,19,Donald Wright,ramosmichelle@example.net,North Deniseside,North,04-01-2026,Sports,Yoga Mat,1,170.99,170.99
+1550,4,Jamie Arnold,barbara10@example.net,Port Keith,South,2025-04-21,ELECTRONICS,Wireless Mouse,4,91.64,366.56
+1403,6,Nicholas Martin,onelson@example.net,Lake Mark,South,2026-03-26,Apparel,Denim Jacket,5,139.38,696.9
+1005,11,Jesse Mckay,teresa28@example.org,Meaganhaven,West,2026/04/19,Home & Kitchen,Cutting Board,2,138.5,277
+1042,19,Donald Wright,ramosmichelle@example.net,North Deniseside,North,04-08-2025,Apparel,Running Shoes,5,100.26,501.3
+1126,19,Donald Wright,ramosmichelle@example.net,North Deniseside,North,2025/10/07,Sports,Tennis Racket,2,94.07,188.14
+1144,7,Rodney Trujillo,nadams@example.net,Port Ronaldburgh,West,2025/08/31,Books,Self-Help Guide,5,62.7,313.5
+1568,34,Jessica Joyce,cruzbarbara@example.com,Lake Ryanhaven,South,18-08-2025,Books,Biography,5,23.57,117.85
+1566,40,Patricia Gibson,jennifercruz@example.com,East Diana,East,01/30/2025,Sports,Tennis Racket,1,178.08,178.08
+1011,25,Shirley Suarez,justin78@example.net,Cherylhaven,West,2026/01/26,Books,Self-Help Guide,5,172.85,864.25
+1382,27,Michael Farrell,dking@example.org,Calderonton,East,2025-03-29,Toys,Puzzle Set,3,65.82,197.46
+1305,25,Shirley Suarez,justin78@example.net,Cherylhaven,West,2025/08/30,Home & Kitchen,Throw Blanket,3,118.58,355.74
+1147,13,Keith Miller,wcabrera@example.net,East Donna,North,09/14/2025,Toys,Building Blocks,1,65.24,65.24
+1302,30,Justin Baxter,sarayoung@example.org,South Angel,West,09/21/2025,Electronics,Bluetooth Speaker,3,115.72,347.16
+1558,33,Martin Ross,sheila14@example.org,Benjaminchester,South,2025-03-18,Home & Kitchen,Non-Stick Pan,4,197.79,791.16
+1400,30,Justin Baxter,sarayoung@example.org,South Angel,West,2026-05-23,Books,Mystery Novel,3,156.15,468.45
+1139,16,Crystal Whitehead,chad34@example.net,Lewisberg,South,02/26/2026,Apparel,Denim Jacket,1,123.85,123.85
+1225,9,Brenda Snyder PhD,hernandezernest@example.net,,North,2026/04/26,Books,Mystery Novel,1,8.71,8.71
+1546,30,Justin Baxter,sarayoung@example.org,South Angel,West,2025/12/12,Toys,Puzzle Set,3,199.25,597.75
+1160,24,Derek Anderson,stephen10@example.com,North Amandahaven,South,12-04-2025,Books,Self-Help Guide,1,82.64,82.64
+1485,37,Carrie Carroll,akelley@example.com,Jasonshire,North,2025/04/17,Apparel,Running Shoes,1,51.41,51.41
+1031,19,Donald Wright,ramosmichelle@example.net,North Deniseside,North,2025-08-11,Books,Biography,1,150.86,150.86
+1404,40,Patricia Gibson,jennifercruz@example.com,East Diana,East,03/15/2026,Books,Cookbook,2,163.64,327.28
+1390,17,Laura Sanchez,maguirre@example.org,Lake Ryanchester,Central,17-05-2026,Books,Sci-Fi Anthology,5,81.55,407.75
+1448,19,Donald Wright,ramosmichelle@example.net,North Deniseside,North,11/08/2025,Sports,Water Bottle,5,194.51,972.55
+1288,30,Justin Baxter,sarayoung@example.org,South Angel,West,17-12-2025,Toys,Remote Car,5,99.42,497.1
+1088,22,Kevin Shaw,brianromero@example.org,New Carlosbury,Central,2025/01/13,Sports,Yoga Mat,4,192.35,769.4
+1308,20,Tammy Allison,richardolson@example.com,East Nicholasfurt,Central,01-05-2025,Home & Kitchen,Cutting Board,2,47.73,95.46
+1296,9,Brenda Snyder PhD,hernandezernest@example.net,Carlsonfurt,North,01/06/2025,Sports,Tennis Racket,4,131.86,527.44
+1108,17,Laura Sanchez,maguirre@example.org,Lake Ryanchester,Central,03/25/2025,Apparel,Denim Jacket,5,19.64,98.2
+1514,2,Lance Hoffman,lrobinson@example.com,Port Lindachester,North,12-12-2025,Home & Kitchen,Throw Blanket,4,172.36,689.44
+1366,6,Nicholas Martin,onelson@example.net,Lake Mark,South,09/06/2025,,Board Game,2,32.07,64.14
