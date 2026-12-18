@@ -5,7 +5,7 @@ SELECT d.full_date,
        SUM(f.order_total)          AS net_revenue,
        COUNT(DISTINCT f.order_id)  AS order_count
 FROM gold.fct_orders f
-JOIN gold.dim_customer c ON c.customer_key = f.customer_key
+JOIN gold.dim_cutomer c ON c.customer_key = f.customer_key
 JOIN gold.dim_date d     ON d.date_key     = f.date_key
 GROUP BY d.full_date, c.customer_region;
 
@@ -17,6 +17,8 @@ SELECT c.customer_id,
        MIN(d.full_date)            AS first_order,
        MAX(d.full_date)            AS last_order
 FROM gold.fct_orders f
-JOIN gold.dim_customer c ON c.customer_key = f.customer_key
+JOIN gold.dim_cutomer c ON c.customer_key = f.customer_key
 JOIN gold.dim_date d     ON d.date_key     = f.date_key
 GROUP BY c.customer_id;
+
+
