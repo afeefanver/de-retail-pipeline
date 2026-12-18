@@ -1,0 +1,22 @@
+SELECT 'bronze' AS layer, COUNT(*) FROM bronze.raw_orders
+UNION ALL SELECT 'silver.orders',   COUNT(*) FROM silver.orders
+UNION ALL SELECT 'dim_customer',    COUNT(*) FROM gold.dim_customer
+UNION ALL SELECT 'dim_product',     COUNT(*) FROM gold.dim_product
+UNION ALL SELECT 'dim_date',        COUNT(*) FROM gold.dim_date
+UNION ALL SELECT 'fct_orders',      COUNT(*) FROM gold.fct_orders
+UNION ALL SELECT 'agg_daily',       COUNT(*) FROM gold.agg_daily_revenue_by_region
+UNION ALL SELECT 'agg_clv',         COUNT(*) FROM gold.agg_customer_lifetime_value;
+
+
+o/p
+     layer     | count
+---------------+-------
+ bronze        |   612
+ silver.orders |   600
+ dim_customer  |    41
+ dim_product   |    30
+ dim_date      |   515
+ fct_orders    |   600
+ agg_daily     |   531
+ agg_clv       |    40
+(8 rows)
