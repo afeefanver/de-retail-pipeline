@@ -8,6 +8,7 @@ from `sql/run_all.sql`.
 
 ## 2. ERD
 ![ERD](docs/erd.png)
+
 Grain: one row in `fct_orders` = one order line item (one product on one order).
 `order_id` is unique after cleaning (600 rows, 600 distinct ids).
 
