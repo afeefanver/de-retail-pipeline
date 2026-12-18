@@ -14,7 +14,7 @@ SELECT o.order_id,
        o.price_imputed,
        o.date_ambiguous
 FROM silver.orders o
-LEFT JOIN gold.dim_customer c
+LEFT JOIN gold.dim_cutomer c
        ON c.customer_id = o.customer_id
       AND o.order_date BETWEEN c.effective_start_date AND c.effective_end_date   -- the SCD2 join
 LEFT JOIN gold.dim_product p
