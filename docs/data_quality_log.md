@@ -166,3 +166,17 @@ Found: 20 rows in each column
 Example: none
 Decision: (fill in Day 3)
 Reason: (fill in Day 3)
+
+
+
+One row in fct_orders = one order line item (one product on one order)
+
+Table	            |             Key            |              Columns
+dim_customer (SCD2) |	customer_key             | customer_id, name, email, city, region, effective_start_date, effective_end_date, is_current
+dim_product	        |   product_key	             |     product_name, category
+dim_date            | 	date_key (e.g. 20260301) |	full_date, day, month, month_name, quarter, year, day_of_week, is_weekend
+fct_orders		    |                            |   order_id, customer_key, product_key, date_key, quantity, unit_price, order_total
+
+
+dim_customer is SC2  -- A customer moved city and region. 
+
