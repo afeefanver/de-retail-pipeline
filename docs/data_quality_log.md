@@ -49,7 +49,6 @@ Decision: Email stays NULL. City is filled from the same customer's other rows, 
 Reason: Email isn't needed for revenue and guessing would create wrong data. A NULL city would create a false SCD2 version for customers 36, 38 and 9, and the single-city rule keeps customer 7's real move intact. Category and name are filled so the rows and their revenue are kept. Price can be derived exactly from the total.
 
 
-
      col     | count
 -------------+-------
  quantity    |     0
@@ -59,8 +58,8 @@ Reason: Email isn't needed for revenue and guessing would create wrong data. A N
 Issue: Non-numeric text in quantity / unit_price / order_total
 Found: 0 rows in each column
 Example: none
-Decision: (fill in Day 3)
-Reason: (fill in Day 3)
+Decision: None needed, cast directly
+Reason: Every non-blank value is a valid number, so the casts are safe.
 
 
  count
@@ -70,8 +69,8 @@ Reason: (fill in Day 3)
 Issue: Negatice quantity
 Found: 5
 Example: none
-Decision: (fill in Day 3)
-Reason: (fill in Day 3)
+Decision: 
+Reason: 
 
 
  count
@@ -81,8 +80,8 @@ Reason: (fill in Day 3)
 Issue: Wrong Total
 Found: 8
 Example: none
-Decision: (fill in Day 3)
-Reason: (fill in Day 3)
+Decision: 
+Reason: 
 
 
 retail_dw=# SELECT customer_region, COUNT(*) FROM bronze.raw_orders GROUP BY 1 ORDER BY 1;
@@ -113,11 +112,11 @@ retail_dw=# SELECT product_category, COUNT(*) FROM bronze.raw_orders GROUP BY 1 
  Toys             |   117
                   |     7
 
-Issue: Case problem
-Found: 6 region rows, 10 category rows
-Example: none
-Decision: (fill in Day 3)
-Reason: (fill in Day 3)
+Issue: Inconsistent casing
+Found: 6 region rows (NORTH 3, SOUTH 2, WEST 1), 10 category rows (APPAREL 3, BOOKS 1, ELECTRONICS 2, SPORTS 4)
+Example: NORTH vs North
+Decision: Fix with INITCAP
+Reason: Otherwise "North" and "NORTH" split into two groups in every report, and the same customer looks like two regions.
 
 
  count
@@ -126,9 +125,9 @@ Reason: (fill in Day 3)
 
 Issue: Blank Customers
 Found: 4 rows
-Example: none
-Decision: (fill in Day 3)
-Reason: (fill in Day 3)
+Example: customer_name empty for a customer who has a name on other rows
+Decision: Fix, fill from the same customer_id on other rows, else 'Unknown'
+Reason: customer_id is the real identity, so the name can be recovered safely.
 
 
  column_name | has_extra_space
@@ -138,8 +137,8 @@ Reason: (fill in Day 3)
 Issue: Extra Whitespace
 Found: 0 rows in each column
 Example: none
-Decision: (fill in Day 3)
-Reason: (fill in Day 3)
+Decision: None needed; TRIM kept in the Silver script as a safeguard
+Reason: No padded values exist today, but TRIM is cheap and protects future loads.
 
 
  customer_id |  customer_city   | customer_region | orders | earliest_text_date
@@ -165,11 +164,11 @@ Reason: (fill in Day 3)
  9           | Carlsonfurt      | North           |     15 | 01/06/2025
  9           |                  | North           |      1 | 2026/04/26
 
-Issue: Customer moved 
-Found: Customer 7 is the only real mover; the other 19 rows are casing and NULL-city noise
-Example: none
-Decision: (fill in Day 3)
-Reason: (fill in Day 3)
+Issue: Customer who moved
+Found: Customer 7 is the only real mover. The other 19 rows from the query are casing or NULL-city noise.
+Example: Jasonfort/North (7 orders, 2025-02-16 to 2025-05-18), then Port Ronaldburgh/West (10 orders, 2025-07-09 to 2026-04-08)
+Decision: Keep both versions in dim_customer (SCD2)
+Reason: If the old address were overwritten, past orders would look like they came from the new region and the history would be wrong.
 
 
 
