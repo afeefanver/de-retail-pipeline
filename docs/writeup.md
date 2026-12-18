@@ -4,7 +4,7 @@
 This pipeline takes one messy retail CSV (612 rows) through three PostgreSQL layers: Bronze (raw copy), Silver (cleaned, typed, deduplicated) and Gold (a star schema plus aggregates). I profiled the data first and logged every issue before fixing anything. All scripts are re-runnable, and the whole warehouse rebuilds with `sql/run_all.sql`.
 
 ## 2. ERD and grain
-![ERD](docs/erd.png)
+![ERD](erd.png)
 
 Grain: one row in `fct_orders` = one order line item (one product on one order). `order_id` is unique after cleaning (600 rows, 600 distinct ids).
 
