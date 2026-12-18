@@ -3,10 +3,10 @@
         612 |                600
 
 Issue: baseline(distinct rows)
-Found: 0 rows in each column
+Found: 612 rows, 600 distinct order_ids
 Example: none
-Decision: (fill in Day 3)
-Reason: (fill in Day 3)
+Decision: Keep Bronze untouched; 12 extra rows are handled in Silver
+Reason: Bronze is the audit copy of the CSV, so cleaning there would remove the ability to replay from the original.
 
 
  extra_duplicate_rows
@@ -14,10 +14,10 @@ Reason: (fill in Day 3)
                    12
 
 Issue: exact duplicates
-Found: 12 rows in each column
+Found: 12 extra rows
 Example: Kevin Shaw , Kevin Shaw
-Decision: (fill in Day 3)
-Reason: (fill in Day 3)
+Decision: Drop, keep one copy per group (ROW_NUMBER, rn = 1)
+Reason: The same event recorded twice would double its revenue. Only fully identical rows are dropped, so no distinct order is lost.
 
 
          format          |  n
@@ -30,8 +30,8 @@ Reason: (fill in Day 3)
 Issue: Mixed date formats
 Found: all format split nearly in 4 parts
 Example: 2025/11/21 ; 03/01/2026
-Decision: (fill in Day 3)
-Reason: (fill in Day 3)
+Decision: Fix, parse into one DATE column
+Reason: Gold needs a real date type for dim_date and the date join. Slash dates are MM/DD/YYYY and dash dates are DD-MM-YYYY (see the ambiguous dates entry for the evidence).
 
 
    column_name    | null_or_blank
@@ -43,10 +43,11 @@ Reason: (fill in Day 3)
  customer_city    |             3
 
 Issue: null or blank
-Found: 22 rows in each column
+Found: 22 blank values across 5 columns (7/4/4/4/3)
 Example: null
-Decision: (fill in Day 3)
-Reason: (fill in Day 3)
+Decision: Email stays NULL. City is filled from the same customer's other rows, but only if the customer has one city. Category is filled from the same product, else 'Unknown'. Price is recovered as total / quantity and flagged price_imputed. Name is filled from the same customer_id, else 'Unknown'.
+Reason: Email isn't needed for revenue and guessing would create wrong data. A NULL city would create a false SCD2 version for customers 36, 38 and 9, and the single-city rule keeps customer 7's real move intact. Category and name are filled so the rows and their revenue are kept. Price can be derived exactly from the total.
+
 
 
      col     | count
@@ -67,7 +68,7 @@ Reason: (fill in Day 3)
      5
 
 Issue: Negatice quantity
-Found: 0 rows in each column
+Found: 5
 Example: none
 Decision: (fill in Day 3)
 Reason: (fill in Day 3)
@@ -78,7 +79,7 @@ Reason: (fill in Day 3)
      8
 
 Issue: Wrong Total
-Found: 0 rows in each column
+Found: 8
 Example: none
 Decision: (fill in Day 3)
 Reason: (fill in Day 3)
@@ -113,7 +114,7 @@ retail_dw=# SELECT product_category, COUNT(*) FROM bronze.raw_orders GROUP BY 1 
                   |     7
 
 Issue: Case problem
-Found: almost every rows in each column
+Found: 6 region rows, 10 category rows
 Example: none
 Decision: (fill in Day 3)
 Reason: (fill in Day 3)
@@ -123,7 +124,8 @@ Reason: (fill in Day 3)
 -------
      4
 
-Found: almost every rows in each column
+Issue: Blank Customers
+Found: 4 rows
 Example: none
 Decision: (fill in Day 3)
 Reason: (fill in Day 3)
@@ -133,6 +135,7 @@ Reason: (fill in Day 3)
 -------------+-----------------
 0
 
+Issue: Extra Whitespace
 Found: 0 rows in each column
 Example: none
 Decision: (fill in Day 3)
@@ -162,7 +165,8 @@ Reason: (fill in Day 3)
  9           | Carlsonfurt      | North           |     15 | 01/06/2025
  9           |                  | North           |      1 | 2026/04/26
 
-Found: 20 rows in each column
+Issue: Customer moved 
+Found: Customer 7 is the only real mover; the other 19 rows are casing and NULL-city noise
 Example: none
 Decision: (fill in Day 3)
 Reason: (fill in Day 3)
@@ -180,3 +184,39 @@ fct_orders		    |                            |   order_id, customer_key, product
 
 dim_customer is SC2  -- A customer moved city and region. 
 
+
+
+ order_id | customer_id | quantity | unit_price | order_total | is_negative | bad_total
+----------+-------------+----------+------------+-------------+-------------+-----------
+ 1025     | 4           |       -1 |      53.49 |      -53.49 | t           | f
+ 1289     | 16          |       -3 |     142.46 |     -427.38 | t           | f
+ 1383     | 30          |       -1 |      90.44 |      -90.44 | t           | f
+ 1529     | 18          |       -2 |      34.24 |      -68.48 | t           | f
+ 1553     | 39          |       -5 |      27.96 |     -139.80 | t           | f
+ 1044     | 9           |        5 |     142.61 |     1453.18 | f           | t
+ 1197     | 23          |        2 |      54.91 |      171.92 | f           | t
+ 1303     | 13          |        3 |      21.91 |       99.08 | f           | t
+ 1328     | 38          |        1 |     194.60 |      422.35 | f           | t
+ 1456     | 13          |        2 |      92.67 |      309.03 | f           | t
+ 1498     | 19          |        4 |      96.83 |      951.36 | f           | t
+ 1520     | 13          |        4 |     128.90 |     1262.30 | f           | t
+ 1526     | 20          |        4 |      54.14 |      436.13 | f           | t
+(13 rows)
+
+Issue: Negative quantity
+Found: 5 (orders 1025, 1289, 1383, 1529, 1553); none were duplicated
+Example: order 1025: qty -1, price 53.49, total -53.49
+Decision: Keep, flag is_negative_qty; Gold treats them as returns
+Reason: Every total equals qty x price (negative), so they look like genuine returns. Deleting them would overstate revenue.
+
+Issue: Total does not equal qty x price
+Found: 8 (orders 1044, 1197, 1303, 1328, 1456, 1498, 1520, 1526), all positive quantity
+Example: order 1044: 5 x 142.61 = 713.05, stored total 1453.18
+Decision: Recompute order_total = qty x price, keep order_total_original, flag total_mismatch
+Reason: Stored totals aren't a whole-number multiple of price, so we can't tell which field is wrong. We trust qty and price (the source fields), and the flag keeps the evidence.
+
+
+Issue: Ambiguous dates
+Found: 113 of 600 Silver rows (flag date_ambiguous)
+Decision: Parse using the convention proven by the other rows: slash = MM/DD/YYYY, dash = DD-MM-YYYY
+Reason: In the non-ambiguous rows, values above 12 only ever appear in one position per separator, so each separator uses one consistent convention. The flag lets analysts exclude or review these rows.
