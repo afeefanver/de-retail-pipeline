@@ -1,0 +1,46 @@
+created the folder structure
+mkdir data, sql, python, docs
+New-Item sql\00_create_schemas.sql, sql\01_bronze_load.sql, python\load_bronze.py, README.md
+your-project-folder/
+├── data/raw_orders.csv
+├── sql/
+├── python/
+├── docs/
+└── README.md
+
+connected with sql shell
+
+created the database
+
+filled in with scripts
+sql/00_create_schemas.sql
+sql/01_bronze_load.sql
+python/load_bronze.py
+
+ran the scripts
+
+verified the row count in both csv and sql
+python/row_conut.py
+ SELECT COUNT(*) FROM bronze.raw_orders;
+numbers match
+
+started with profiling
+profiling_scratch.sql
+
+found every issues and enterd as log it into data_quality_log.md
+
+
+Designed the ERD diagram for Gold
+
+with the logs, created a silver script
+02_silver_orders.sql
+
+and also did verification with verif_silver.sql
+and checked all test cases passed 100%
+
+started with gold sql build
+build around 8 sql files for gold build and tested and verified its correctness. 
+
+and verified it all.
+
+created md file of this project.
