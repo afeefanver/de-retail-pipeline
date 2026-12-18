@@ -3,11 +3,11 @@ import psycopg2
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CSV_PATH = ROOT / "data" / "raw_orders.csv"
+CSV_PATH = ROOT / "data" / "raw_orders - raw_orders.csv"
 SQL_PATH = ROOT / "sql" / "01_bronze_load.sql"
 
 conn = psycopg2.connect(
-    dbname="retail_dw", user="postgres", password="YOUR_PASSWORD",
+    dbname="retail_dw", user="postgres", password="a77e0c160c74",
     host="localhost", port=5432,
 )
 
