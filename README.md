@@ -1,49 +1,47 @@
-# Retail Sales Pipeline: Write-up
+# Retail Sales Pipeline (Bronze → Silver → Gold)
 
-## 1. Overview
-A PostgreSQL pipeline that takes one messy retail CSV (612 rows) through three layers:
-Bronze (raw copy), Silver (cleaned, typed, deduplicated) and Gold (star schema plus
-aggregates for analysts). All scripts are re-runnable and the full warehouse rebuilds
-from `sql/run_all.sql`.
+A PostgreSQL warehouse built from `data/raw_orders.csv` (612 raw rows). Transformations are in SQL; Python is used only to load the CSV.
 
-## 2. ERD
-![ERD](docs/erd.png)
+## Requirements
+- PostgreSQL with a database named `retail_dw`
+- Python 3 with `psycopg2-binary`
 
-Grain: one row in `fct_orders` = one order line item (one product on one order).
-`order_id` is unique after cleaning (600 rows, 600 distinct ids).
+## How to run
+1. Put your database password in `python/load_bronze.py`.
+2. From the project folder:
 
-## 3. Why Bronze / Silver / Gold
-- Bronze: all TEXT, an exact copy of the CSV, so a bad load can't alter values and I can always replay.
-- Silver: one trustworthy row per fact, with real types and quality flags.
-- Gold: a star schema with surrogate keys, shaped for simple, fast analyst queries.
+       psql -U postgres -d retail_dw -f sql/run_all.sql
 
-## 4. Data quality
-| Issue | Found | Decision | Reason |
-|---|---|---|---|
-| Exact duplicates | 12 | Drop, keep one | Would double revenue |
-| Mixed date formats | 4 formats | Parse to DATE (slash = MM/DD, dash = DD-MM); 113 ambiguous rows flagged | Gold needs a real date |
-| Blank values | 22 across 5 columns | Fill, impute or keep NULL by column | Keep rows without inventing data |
-| Negative quantity | 5 | Keep, flag as returns | Consistent totals, so likely genuine returns |
-| Total ≠ qty × price | 8 | Recompute, keep original, flag | Can't tell which field is wrong; trust qty and price |
-| Casing | 6 region, 10 category rows | INITCAP | Prevents split groups |
-| Blank names | 4 | Fill from same customer_id | ID is the real identity |
-Row accounting: 612 Bronze − 12 duplicates = 600 Silver = 600 fact rows.
+The runner drops and rebuilds all three schemas, so it is safe to run repeatedly.
+`sql/08_queries.sql` (ranking, running total, EXPLAIN ANALYZE) is run separately.
 
-## 5. SCD Type 2
-Customer 7 moved from Jasonfort/North (orders 2025-02-16 to 2025-05-18) to Port
-Ronaldburgh/West (from 2025-07-09). `dim_customer` keeps both versions with
-effective dates and an `is_current` flag. `fct_orders` joins each order to the version
-valid on its order date, so old orders stay with North and new ones with West
-(7 and 10 orders). Joining on customer_id alone would duplicate rows or rewrite history.
+## Scripts
+| Script | Purpose |
+|---|---|
+| 00_create_schemas.sql | Drops and creates bronze, silver, gold |
+| 01_bronze_load.sql | Creates all-TEXT `bronze.raw_orders` (run by load_bronze.py) |
+| python/load_bronze.py | Loads the CSV untouched |
+| 02_silver_orders.sql | Dedupes, cleans, types, flags |
+| 03_gold_dim_customer.sql | dim_customer with SCD Type 2 |
+| 04_gold_dim_product.sql | dim_product |
+| 05_gold_dim_date.sql | dim_date |
+| 06_gold_fct_orders.sql | fct_orders (surrogate keys, SCD2 date join) |
+| 07_gold_aggregates.sql | Daily revenue by region, customer lifetime value |
+| 08_queries.sql | Ranking, running total, EXPLAIN ANALYZE |
 
-## 6. Performance note
-<4-6 lines from your EXPLAIN ANALYZE: Seq Scan vs Index Scan, where the time went,
-actual vs estimated rows. At 600 rows a Seq Scan is the right plan.>
+## Expected row counts after a rebuild
+| Table | Rows |
+|---|---|
+| bronze.raw_orders | 612 |
+| silver.orders | 600 |
+| gold.dim_customer | 41 |
+| gold.dim_product | 30 |
+| gold.dim_date | 515 |
+| gold.fct_orders | 600 |
+| gold.agg_daily_revenue_by_region | 531 |
+| gold.agg_customer_lifetime_value | 40 |
 
-## 7. What I'd do differently
-- Incremental loads instead of a full rebuild
-- Automated data quality tests, and a quarantine table for rejected rows
-- Orchestration with Airflow
-- Partition the fact table by date; indexes on join keys; columnar storage at scale
-- dbt for the transformations
-- Revenue here is net (returns included as negatives); a gross version would exclude them
+## Docs
+- `docs/erd.png`: star schema diagram
+- `docs/data_quality_log.md`: every issue with count, decision and reason
+- `docs/writeup.md`: design and decisions
